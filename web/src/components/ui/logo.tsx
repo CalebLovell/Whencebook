@@ -1,22 +1,15 @@
-/** The site's mark: a book with a map pin on its cover. `public/favicon.svg` is the same drawing. */
+/** The site's mark: a book with a map pin cut out of its cover. `public/favicon.svg` is the same drawing. */
 export function Logo({ className }: { className?: string }) {
 	return (
 		<svg
 			aria-hidden="true"
-			viewBox="0 0 24 24"
-			fill="none"
-			stroke="currentColor"
-			strokeWidth={2}
-			strokeLinecap="round"
-			strokeLinejoin="round"
+			viewBox="0 0 64 64"
+			fill="currentColor"
 			className={className}
 		>
-			<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" />
 			<path
-				fill="currentColor"
-				stroke="none"
 				fillRule="evenodd"
-				d="M12.3 14.6c-2.7-2.7-4-4.6-4-6.3a4 4 0 0 1 8 0c0 1.7-1.3 3.6-4 6.3zM12.3 9.7a1.45 1.45 0 1 0 0-2.9 1.45 1.45 0 0 0 0 2.9z"
+				d="M18 4H52a4 4 0 0 1 4 4V46.5a1.5 1.5 0 0 1 -1.5 1.5H18a2 2 0 0 0 0 4H54.5a1.5 1.5 0 0 1 1.5 1.5V56a4 4 0 0 1 -4 4H18a10 10 0 0 1 -10 -10V14a10 10 0 0 1 10 -10ZM41.27 27.7L33.29 41.26A1.5 1.5 0 0 1 30.71 41.26L22.73 27.7A10.75 10.75 0 1 1 41.27 27.7ZM28 22.25a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z"
 			/>
 		</svg>
 	);
