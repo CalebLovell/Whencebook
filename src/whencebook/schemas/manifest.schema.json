@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "whencebook/manifest",
+  "title": "family.json: what one family's data repo is, and its settings",
+  "type": "object",
+  "required": [
+    "format",
+    "home"
+  ],
+  "properties": {
+    "_doc": {
+      "type": "string"
+    },
+    "format": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+(\\.\\d+)?$",
+      "description": "the format version the repo is in"
+    },
+    "family": {
+      "type": "string",
+      "description": "a display name for the family (a surname)"
+    },
+    "home": {
+      "type": "object",
+      "required": [
+        "name",
+        "countries"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "the home country as the story names it (\"America\")"
+        },
+        "countries": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "description": "top-level place names that count as home: born under one of these is born at home"
+        },
+        "pack": {
+          "type": "string",
+          "description": "which country's extras the website uses (colony flags), e.g. \"us\""
+        }
+      },
+      "additionalProperties": false
+    },
+    "preferences": {
+      "type": "object",
+      "description": "how the website shows this family (SPEC.md lists the known keys)"
+    },
+    "not_living": {
+      "type": "object",
+      "description": "a name a living (Private) person shares with someone in the records, and why it may appear",
+      "additionalProperties": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": {
+    "type": "object",
+    "description": "a tool's own settings, under a key of its own"
+  }
+}

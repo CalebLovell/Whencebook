@@ -1,0 +1,14 @@
+{
+  "batch": "2026-01-10-ashgrove",
+  "log": "research/log/2026-01-10-ashgrove.md",
+  "engine": "whencebook sample",
+  "applied": "2026-01-10T12:00:00Z",
+  "decisions": [],
+  "ops": [
+    {
+      "op": "note",
+      "id": "sample-1",
+      "summary": "recorded as built by tools/make_sample.py"
+    }
+  ]
+}

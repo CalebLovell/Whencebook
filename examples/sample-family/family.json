@@ -1,0 +1,15 @@
+{
+  "_doc": "A made-up family for tests and demos. Everyone in it is invented.",
+  "format": "1.0",
+  "family": "Ashgrove",
+  "home": {
+    "name": "America",
+    "countries": [
+      "USA",
+      "Colony of Pennsylvania"
+    ],
+    "pack": "us"
+  },
+  "preferences": {},
+  "not_living": {}
+}

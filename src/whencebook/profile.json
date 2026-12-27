@@ -1,0 +1,73 @@
+{
+  "_doc": "The Whencebook profile of Gramps XML: what a conforming tree may contain. SPEC.md explains each part. Read by the conformance tests and by any tool.",
+  "format": "1.1.0",
+  "gramps_xml": "1.7.2",
+  "events": {
+    "person": [
+      "Birth", "Baptism", "Christening", "Death", "Burial", "Cremation", "Census", "Residence", "Occupation",
+      "Education", "Graduation", "Degree", "Religion", "Ordination", "Confirmation", "First Communion",
+      "Military Service", "Elected", "Property", "Will", "Probate", "Immigration", "Emigration", "Naturalization",
+      "Retirement", "Medical Information", "Cause Of Death", "Nobility Title", "Number of Marriages", "Adopted"
+    ],
+    "family": [
+      "Marriage", "Marriage Banns", "Marriage License", "Marriage Contract", "Marriage Settlement",
+      "Engagement", "Divorce", "Divorce Filing", "Annulment"
+    ],
+    "custom": ["Court", "Tax list", "Arrival", "Departure"],
+    "vital": ["Birth", "Baptism", "Christening", "Death", "Burial", "Cremation"],
+    "birth": ["Birth", "Baptism", "Christening"],
+    "death": ["Death", "Burial", "Cremation"]
+  },
+  "attributes": {
+    "grades": ["Ancestor proof", "Birthplace proof", "Arrival proof"],
+    "bookkeeping": ["_UID", "Merged Gramps ID", "Ancestry tree ID"]
+  },
+  "grade_values": ["Proven", "Probable", "Possible", "Unproven"],
+  "weak_grades": ["Possible", "Unproven"],
+  "tags": {
+    "Immigrant": "the line ends here: the last ancestor born abroad (or probably so)",
+    "Brick wall": "the line ends here: parents not found after a full search",
+    "Life story": "this direct ancestor's life has been researched",
+    "Review": "an open question needs looking at (always with a To Do note)",
+    "Date conflict": "two records disagree about a date"
+  },
+  "end_tags": ["Immigrant", "Brick wall"],
+  "notes": {
+    "dated": ["Research", "Proof statement", "Proof", "Settled", "To Do"],
+    "gramps": [
+      "General", "Media Note", "Citation", "Source text", "Source Note", "Event Note", "Person Note",
+      "Family Note", "Address Note", "Place Note", "Name Note", "Attribute Note", "Child Reference Note",
+      "Repository Note", "Transcript", "Summary", "Link", "Report"
+    ],
+    "date_prefix": "^\\d{4}-\\d{2}-\\d{2}"
+  },
+  "child_relations": {
+    "blood": ["Birth"],
+    "not_blood": ["Adopted", "Stepchild", "Foster", "Sponsored", "None"]
+  },
+  "confidence": {
+    "4": "Very High: an original record with primary information that states the fact directly",
+    "3": "High: an image of an original record, or an original with secondary information",
+    "2": "Normal: an index, abstract or transcript; a compiled work that cites its sources",
+    "1": "Low: an online family tree, a memorial's text, a compiled work with no sources",
+    "0": "Very Low: a family story, a name match, a fact carried over from an earlier tree"
+  },
+  "unsourced_source": "Earlier family trees",
+  "told_source": "Told by the family",
+  "title_in_first_name": "^\\*?(Rev|Dr|Capt|Col|Maj|Lt|Gen|Sgt|Cpl|Ens|Hon|Judge|Sir|Lady|Deacon|Elder)\\b\\.?\\s",
+  "grade_words_in_page": "^(STRONG|GOOD|WEAK|Strong|Good|Weak)\\b",
+  "layout": {
+    "manifest": "family.json",
+    "tree": "tree/tree.gramps.xml",
+    "proofs": "research/proofs",
+    "logs": "research/log",
+    "history": "history",
+    "changes": "changes",
+    "notes": "notes",
+    "private": "private",
+    "work": ".work",
+    "shown": ["research/proofs", "research/log", "history", "notes", "docs"]
+  },
+  "proof_id": "\\[(I\\d{4,})\\]",
+  "max_file_bytes": 95000000
+}

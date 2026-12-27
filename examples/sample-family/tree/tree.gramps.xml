@@ -1,0 +1,1410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE database PUBLIC "-//Gramps//DTD Gramps XML 1.7.2//EN"
+"http://gramps-project.org/xml/1.7.2/grampsxml.dtd">
+<database xmlns="http://gramps-project.org/xml/1.7.2/">
+  <header>
+    <created date="2026-01-01" version="whencebook sample"/>
+    <researcher>
+    </researcher>
+    <mediapath>.</mediapath>
+  </header>
+  <tags>
+    <tag handle="_t0001" change="1767225600" name="Immigrant" color="#1E8449" priority="0"/>
+    <tag handle="_t0002" change="1767225600" name="Brick wall" color="#717D7E" priority="0"/>
+    <tag handle="_t0003" change="1767225600" name="Life story" color="#2E86C1" priority="0"/>
+    <tag handle="_t0004" change="1767225600" name="Review" color="#E67E22" priority="0"/>
+    <tag handle="_t0005" change="1767225600" name="Date conflict" color="#C0392B" priority="0"/>
+  </tags>
+  <events>
+    <event handle="_e0001" change="1767225600" id="E0001">
+      <type>Birth</type>
+      <dateval val="1990-05-14"/>
+      <place hlink="_p0004"/>
+      <citationref hlink="_c0001"/>
+    </event>
+    <event handle="_e0002" change="1767225600" id="E0002">
+      <type>Birth</type>
+      <dateval val="1958-03-02"/>
+      <place hlink="_p0004"/>
+      <citationref hlink="_c0002"/>
+    </event>
+    <event handle="_e0003" change="1767225600" id="E0003">
+      <type>Birth</type>
+      <dateval val="1960-07-21"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0003"/>
+    </event>
+    <event handle="_e0004" change="1767225600" id="E0004">
+      <type>Birth</type>
+      <dateval val="1962-11-09"/>
+      <place hlink="_p0004"/>
+      <citationref hlink="_c0004"/>
+    </event>
+    <event handle="_e0005" change="1767225600" id="E0005">
+      <type>Birth</type>
+      <dateval val="1925-02-11"/>
+      <place hlink="_p0004"/>
+      <citationref hlink="_c0005"/>
+    </event>
+    <event handle="_e0006" change="1767225600" id="E0006">
+      <type>Death</type>
+      <dateval val="1999-08-30"/>
+      <place hlink="_p0004"/>
+      <citationref hlink="_c0006"/>
+    </event>
+    <event handle="_e0007" change="1767225600" id="E0007">
+      <type>Birth</type>
+      <dateval val="1928-06-03"/>
+      <place hlink="_p0005"/>
+      <citationref hlink="_c0007"/>
+    </event>
+    <event handle="_e0008" change="1767225600" id="E0008">
+      <type>Death</type>
+      <dateval val="2010-01-17"/>
+      <place hlink="_p0004"/>
+      <citationref hlink="_c0008"/>
+    </event>
+    <event handle="_e0009" change="1767225600" id="E0009">
+      <type>Birth</type>
+      <dateval val="1930-09-12"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0009"/>
+    </event>
+    <event handle="_e0010" change="1767225600" id="E0010">
+      <type>Death</type>
+      <dateval val="2005-04-04"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0010"/>
+    </event>
+    <event handle="_e0011" change="1767225600" id="E0011">
+      <type>Birth</type>
+      <dateval val="1932-12-01"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0011"/>
+    </event>
+    <event handle="_e0012" change="1767225600" id="E0012">
+      <type>Death</type>
+      <dateval val="2015-10-22"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0012"/>
+    </event>
+    <event handle="_e0013" change="1767225600" id="E0013">
+      <type>Birth</type>
+      <dateval val="1895-04-18"/>
+      <place hlink="_p0004"/>
+      <citationref hlink="_c0015"/>
+    </event>
+    <event handle="_e0014" change="1767225600" id="E0014">
+      <type>Death</type>
+      <dateval val="1960-02-05"/>
+      <place hlink="_p0004"/>
+      <citationref hlink="_c0014"/>
+    </event>
+    <event handle="_e0015" change="1767225600" id="E0015">
+      <type>Occupation</type>
+      <dateval val="1930"/>
+      <place hlink="_p0004"/>
+      <description>In 1930 he kept a hardware store on Main Street in Millbrook.</description>
+      <citationref hlink="_c0013"/>
+    </event>
+    <event handle="_e0016" change="1767225600" id="E0016">
+      <type>Birth</type>
+      <dateval val="1898-10-02"/>
+      <place hlink="_p0005"/>
+      <citationref hlink="_c0016"/>
+    </event>
+    <event handle="_e0017" change="1767225600" id="E0017">
+      <type>Death</type>
+      <dateval val="1970-03-12"/>
+      <place hlink="_p0004"/>
+      <citationref hlink="_c0017"/>
+    </event>
+    <event handle="_e0018" change="1767225600" id="E0018">
+      <type>Marriage</type>
+      <dateval val="1921-06-11"/>
+      <place hlink="_p0004"/>
+      <citationref hlink="_c0018"/>
+    </event>
+    <event handle="_e0019" change="1767225600" id="E0019">
+      <type>Birth</type>
+      <dateval val="1900-01-20"/>
+      <place hlink="_p0005"/>
+      <citationref hlink="_c0019"/>
+    </event>
+    <event handle="_e0020" change="1767225600" id="E0020">
+      <type>Death</type>
+      <dateval val="1965-07-07"/>
+      <place hlink="_p0005"/>
+      <citationref hlink="_c0020"/>
+    </event>
+    <event handle="_e0021" change="1767225600" id="E0021">
+      <type>Birth</type>
+      <dateval val="1902-03-15"/>
+      <place hlink="_p0014"/>
+      <citationref hlink="_c0022"/>
+    </event>
+    <event handle="_e0022" change="1767225600" id="E0022">
+      <type>Immigration</type>
+      <dateval val="1910-05-02"/>
+      <place hlink="_p0018"/>
+      <description>In May 1910 she landed at New York with her mother, bound for Albion County.</description>
+      <citationref hlink="_c0023"/>
+    </event>
+    <event handle="_e0023" change="1767225600" id="E0023">
+      <type>Death</type>
+      <dateval val="1980-09-30"/>
+      <place hlink="_p0005"/>
+      <citationref hlink="_c0024"/>
+    </event>
+    <event handle="_e0024" change="1767225600" id="E0024">
+      <type>Birth</type>
+      <dateval val="1899-08-08"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0026"/>
+    </event>
+    <event handle="_e0025" change="1767225600" id="E0025">
+      <type>Death</type>
+      <dateval val="1972-12-24"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0027"/>
+    </event>
+    <event handle="_e0026" change="1767225600" id="E0026">
+      <type>Birth</type>
+      <dateval val="1903-02-27"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0029"/>
+    </event>
+    <event handle="_e0027" change="1767225600" id="E0027">
+      <type>Death</type>
+      <dateval val="1985-06-30"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0030"/>
+    </event>
+    <event handle="_e0028" change="1767225600" id="E0028">
+      <type>Birth</type>
+      <dateval val="1897-07-01"/>
+      <place hlink="_p0012"/>
+      <citationref hlink="_c0032"/>
+    </event>
+    <event handle="_e0029" change="1767225600" id="E0029">
+      <type>Immigration</type>
+      <dateval val="1905-04-03"/>
+      <place hlink="_p0018"/>
+      <description>In April 1905 he came through New York with his parents.</description>
+      <citationref hlink="_c0033"/>
+    </event>
+    <event handle="_e0030" change="1767225600" id="E0030">
+      <type>Death</type>
+      <dateval val="1950-01-15"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0034"/>
+    </event>
+    <event handle="_e0031" change="1767225600" id="E0031">
+      <type>Birth</type>
+      <dateval val="1901-04-04"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0035"/>
+    </event>
+    <event handle="_e0032" change="1767225600" id="E0032">
+      <type>Death</type>
+      <dateval val="1977-08-19"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0036"/>
+    </event>
+    <event handle="_e0033" change="1767225600" id="E0033">
+      <type>Birth</type>
+      <dateval val="1865-09-09"/>
+      <place hlink="_p0012"/>
+      <citationref hlink="_c0037"/>
+    </event>
+    <event handle="_e0034" change="1767225600" id="E0034">
+      <type>Immigration</type>
+      <dateval val="1887"/>
+      <place hlink="_p0018"/>
+      <description>In 1887 he crossed from England and settled in Albion County.</description>
+      <citationref hlink="_c0038"/>
+    </event>
+    <event handle="_e0035" change="1767225600" id="E0035">
+      <type>Death</type>
+      <dateval val="1930-11-11"/>
+      <place hlink="_p0004"/>
+      <citationref hlink="_c0039"/>
+    </event>
+    <event handle="_e0036" change="1767225600" id="E0036">
+      <type>Birth</type>
+      <dateval val="1868-01-30"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0042"/>
+    </event>
+    <event handle="_e0037" change="1767225600" id="E0037">
+      <type>Death</type>
+      <dateval val="1941-05-05"/>
+      <place hlink="_p0004"/>
+      <citationref hlink="_c0043"/>
+    </event>
+    <event handle="_e0038" change="1767225600" id="E0038">
+      <type>Birth</type>
+      <dateval val="1840-06-06"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0044"/>
+    </event>
+    <event handle="_e0039" change="1767225600" id="E0039">
+      <type>Death</type>
+      <dateval val="1900-02-02"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0045"/>
+    </event>
+    <event handle="_e0040" change="1767225600" id="E0040">
+      <type>Will</type>
+      <dateval val="1899-12-01"/>
+      <place hlink="_p0007"/>
+      <description>In December 1899 he left his farm to his wife and named each child.</description>
+      <citationref hlink="_c0046"/>
+    </event>
+    <event handle="_e0041" change="1767225600" id="E0041">
+      <type>Birth</type>
+      <dateval val="1772" type="about"/>
+      <place hlink="_p0010"/>
+      <citationref hlink="_c0047"/>
+    </event>
+    <event handle="_e0042" change="1767225600" id="E0042">
+      <type>Death</type>
+      <dateval val="1849"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0048"/>
+    </event>
+    <event handle="_e0043" change="1767225600" id="E0043">
+      <type>Birth</type>
+      <dateval val="1870"/>
+      <place hlink="_p0005"/>
+      <citationref hlink="_c0050"/>
+    </event>
+    <event handle="_e0044" change="1767225600" id="E0044">
+      <type>Death</type>
+      <dateval val="1940"/>
+      <place hlink="_p0005"/>
+      <citationref hlink="_c0051"/>
+    </event>
+    <event handle="_e0045" change="1767225600" id="E0045">
+      <type>Birth</type>
+      <dateval val="1872"/>
+      <place hlink="_p0005"/>
+      <citationref hlink="_c0053"/>
+    </event>
+    <event handle="_e0046" change="1767225600" id="E0046">
+      <type>Death</type>
+      <dateval val="1945"/>
+      <place hlink="_p0005"/>
+      <citationref hlink="_c0054"/>
+    </event>
+    <event handle="_e0047" change="1767225600" id="E0047">
+      <type>Birth</type>
+      <dateval val="1872"/>
+      <place hlink="_p0005"/>
+      <citationref hlink="_c0055"/>
+    </event>
+    <event handle="_e0048" change="1767225600" id="E0048">
+      <type>Death</type>
+      <dateval val="1940"/>
+      <place hlink="_p0005"/>
+      <citationref hlink="_c0056"/>
+    </event>
+    <event handle="_e0049" change="1767225600" id="E0049">
+      <type>Birth</type>
+      <dateval val="1870"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0057"/>
+    </event>
+    <event handle="_e0050" change="1767225600" id="E0050">
+      <type>Death</type>
+      <dateval val="1935"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0058"/>
+    </event>
+    <event handle="_e0051" change="1767225600" id="E0051">
+      <type>Birth</type>
+      <dateval val="1875"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0059"/>
+    </event>
+    <event handle="_e0052" change="1767225600" id="E0052">
+      <type>Death</type>
+      <dateval val="1950"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0060"/>
+    </event>
+    <event handle="_e0053" change="1767225600" id="E0053">
+      <type>Birth</type>
+      <dateval val="1870-02-02"/>
+      <place hlink="_p0015"/>
+      <citationref hlink="_c0061"/>
+    </event>
+    <event handle="_e0054" change="1767225600" id="E0054">
+      <type>Death</type>
+      <dateval val="1931-03-03"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0062"/>
+    </event>
+    <event handle="_e0055" change="1767225600" id="E0055">
+      <type>Birth</type>
+      <dateval val="1874-08-08"/>
+      <place hlink="_p0016"/>
+      <citationref hlink="_c0063"/>
+    </event>
+    <event handle="_e0056" change="1767225600" id="E0056">
+      <type>Death</type>
+      <dateval val="1950-12-12"/>
+      <place hlink="_p0008"/>
+      <citationref hlink="_c0064"/>
+    </event>
+  </events>
+  <people home="_i0001">
+    <person handle="_i0001" change="1767225600" id="I0001" priv="1">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Nora</first>
+        <surname>Ashgrove</surname>
+      </name>
+      <eventref hlink="_e0001" role="Primary"/>
+      <childof hlink="_f0001"/>
+    </person>
+    <person handle="_i0002" change="1767225600" id="I0002" priv="1">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Daniel</first>
+        <surname>Ashgrove</surname>
+      </name>
+      <eventref hlink="_e0002" role="Primary"/>
+      <childof hlink="_f0002"/>
+      <parentin hlink="_f0001"/>
+    </person>
+    <person handle="_i0003" change="1767225600" id="I0003" priv="1">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Ruth</first>
+        <surname>Penhallow</surname>
+      </name>
+      <eventref hlink="_e0003" role="Primary"/>
+      <childof hlink="_f0003"/>
+      <parentin hlink="_f0001"/>
+    </person>
+    <person handle="_i0004" change="1767225600" id="I0004" priv="1">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Laura</first>
+        <surname>Ashgrove</surname>
+      </name>
+      <eventref hlink="_e0004" role="Primary"/>
+      <childof hlink="_f0002"/>
+    </person>
+    <person handle="_i0005" change="1767225600" id="I0005">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Thomas</first>
+        <surname>Ashgrove</surname>
+      </name>
+      <eventref hlink="_e0005" role="Primary"/>
+      <eventref hlink="_e0006" role="Primary"/>
+      <childof hlink="_f0004"/>
+      <parentin hlink="_f0002"/>
+    </person>
+    <person handle="_i0006" change="1767225600" id="I0006">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Helen</first>
+        <surname>Tolliver</surname>
+      </name>
+      <eventref hlink="_e0007" role="Primary"/>
+      <eventref hlink="_e0008" role="Primary"/>
+      <childof hlink="_f0005"/>
+      <parentin hlink="_f0002"/>
+    </person>
+    <person handle="_i0007" change="1767225600" id="I0007">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Walter</first>
+        <surname>Penhallow</surname>
+      </name>
+      <eventref hlink="_e0009" role="Primary"/>
+      <eventref hlink="_e0010" role="Primary"/>
+      <childof hlink="_f0006"/>
+      <parentin hlink="_f0003"/>
+    </person>
+    <person handle="_i0008" change="1767225600" id="I0008">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Margaret</first>
+        <surname>Quennell</surname>
+      </name>
+      <eventref hlink="_e0011" role="Primary"/>
+      <eventref hlink="_e0012" role="Primary"/>
+      <childof hlink="_f0007"/>
+      <parentin hlink="_f0003"/>
+    </person>
+    <person handle="_i0009" change="1767225600" id="I0009">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Samuel</first>
+        <surname>Ashgrove</surname>
+      </name>
+      <eventref hlink="_e0013" role="Primary"/>
+      <eventref hlink="_e0014" role="Primary"/>
+      <eventref hlink="_e0015" role="Primary"/>
+      <attribute type="Ancestor proof" value="Proven">
+        <citationref hlink="_c0013"/>
+      </attribute>
+      <childof hlink="_f0008"/>
+      <parentin hlink="_f0004"/>
+      <noteref hlink="_n0001"/>
+      <noteref hlink="_n0002"/>
+      <noteref hlink="_n0031"/>
+      <tagref hlink="_t0003"/>
+    </person>
+    <person handle="_i0010" change="1767225600" id="I0010">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Clara</first>
+        <surname>Brannock</surname>
+      </name>
+      <eventref hlink="_e0016" role="Primary"/>
+      <eventref hlink="_e0017" role="Primary"/>
+      <attribute type="Ancestor proof" value="Proven">
+        <citationref hlink="_c0013"/>
+      </attribute>
+      <childof hlink="_f0011"/>
+      <parentin hlink="_f0004"/>
+      <noteref hlink="_n0003"/>
+      <noteref hlink="_n0004"/>
+      <tagref hlink="_t0003"/>
+    </person>
+    <person handle="_i0011" change="1767225600" id="I0011">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>James</first>
+        <surname>Tolliver</surname>
+      </name>
+      <eventref hlink="_e0019" role="Primary"/>
+      <eventref hlink="_e0020" role="Primary"/>
+      <attribute type="Ancestor proof" value="Proven">
+        <citationref hlink="_c0021"/>
+      </attribute>
+      <childof hlink="_f0012"/>
+      <parentin hlink="_f0005"/>
+      <noteref hlink="_n0005"/>
+      <noteref hlink="_n0006"/>
+      <tagref hlink="_t0003"/>
+    </person>
+    <person handle="_i0012" change="1767225600" id="I0012">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Edith</first>
+        <surname>Kettering</surname>
+      </name>
+      <eventref hlink="_e0021" role="Primary"/>
+      <eventref hlink="_e0022" role="Primary"/>
+      <eventref hlink="_e0023" role="Primary"/>
+      <attribute type="Ancestor proof" value="Proven">
+        <citationref hlink="_c0013"/>
+      </attribute>
+      <attribute type="Birthplace proof" value="Probable">
+        <citationref hlink="_c0025"/>
+      </attribute>
+      <attribute type="Arrival proof" value="Proven">
+        <citationref hlink="_c0025"/>
+      </attribute>
+      <parentin hlink="_f0005"/>
+      <noteref hlink="_n0007"/>
+      <noteref hlink="_n0008"/>
+      <tagref hlink="_t0001"/>
+      <tagref hlink="_t0003"/>
+    </person>
+    <person handle="_i0013" change="1767225600" id="I0013">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Henry</first>
+        <surname>Penhallow</surname>
+      </name>
+      <eventref hlink="_e0024" role="Primary"/>
+      <eventref hlink="_e0025" role="Primary"/>
+      <attribute type="Ancestor proof" value="Proven">
+        <citationref hlink="_c0028"/>
+      </attribute>
+      <childof hlink="_f0013"/>
+      <parentin hlink="_f0006"/>
+      <noteref hlink="_n0009"/>
+      <noteref hlink="_n0010"/>
+      <tagref hlink="_t0003"/>
+    </person>
+    <person handle="_i0014" change="1767225600" id="I0014">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Alice</first>
+        <surname>Wexley</surname>
+      </name>
+      <eventref hlink="_e0026" role="Primary"/>
+      <eventref hlink="_e0027" role="Primary"/>
+      <attribute type="Ancestor proof" value="Proven">
+        <citationref hlink="_c0031"/>
+      </attribute>
+      <parentin hlink="_f0006"/>
+      <noteref hlink="_n0011"/>
+      <noteref hlink="_n0012"/>
+      <tagref hlink="_t0003"/>
+    </person>
+    <person handle="_i0015" change="1767225600" id="I0015">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Frederick</first>
+        <surname>Quennell</surname>
+      </name>
+      <eventref hlink="_e0028" role="Primary"/>
+      <eventref hlink="_e0029" role="Primary"/>
+      <eventref hlink="_e0030" role="Primary"/>
+      <objref hlink="_o0001"/>
+      <attribute type="Ancestor proof" value="Proven">
+        <citationref hlink="_c0013"/>
+      </attribute>
+      <attribute type="Birthplace proof" value="Proven">
+        <citationref hlink="_c0033"/>
+      </attribute>
+      <attribute type="Arrival proof" value="Proven">
+        <citationref hlink="_c0033"/>
+      </attribute>
+      <parentin hlink="_f0007"/>
+      <noteref hlink="_n0013"/>
+      <noteref hlink="_n0014"/>
+      <tagref hlink="_t0001"/>
+      <tagref hlink="_t0003"/>
+    </person>
+    <person handle="_i0016" change="1767225600" id="I0016">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Mary</first>
+        <surname>Lindqvist</surname>
+      </name>
+      <eventref hlink="_e0031" role="Primary"/>
+      <eventref hlink="_e0032" role="Primary"/>
+      <attribute type="Ancestor proof" value="Proven">
+        <citationref hlink="_c0013"/>
+      </attribute>
+      <childof hlink="_f0014"/>
+      <parentin hlink="_f0007"/>
+      <noteref hlink="_n0015"/>
+      <noteref hlink="_n0016"/>
+      <tagref hlink="_t0003"/>
+    </person>
+    <person handle="_i0017" change="1767225600" id="I0017">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>John</first>
+        <surname>Ashgrove</surname>
+      </name>
+      <eventref hlink="_e0033" role="Primary"/>
+      <eventref hlink="_e0034" role="Primary"/>
+      <eventref hlink="_e0035" role="Primary"/>
+      <objref hlink="_o0002"/>
+      <attribute type="Ancestor proof" value="Probable">
+        <citationref hlink="_c0013"/>
+      </attribute>
+      <attribute type="Birthplace proof" value="Probable">
+        <citationref hlink="_c0040"/>
+      </attribute>
+      <attribute type="Arrival proof" value="Possible">
+        <citationref hlink="_c0041"/>
+      </attribute>
+      <parentin hlink="_f0008"/>
+      <noteref hlink="_n0017"/>
+      <noteref hlink="_n0018"/>
+      <noteref hlink="_n0019"/>
+      <tagref hlink="_t0001"/>
+      <tagref hlink="_t0003"/>
+    </person>
+    <person handle="_i0018" change="1767225600" id="I0018">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Sarah</first>
+        <surname>Greaves</surname>
+      </name>
+      <eventref hlink="_e0036" role="Primary"/>
+      <eventref hlink="_e0037" role="Primary"/>
+      <attribute type="Ancestor proof" value="Probable">
+        <citationref hlink="_c0013"/>
+      </attribute>
+      <childof hlink="_f0009"/>
+      <parentin hlink="_f0008"/>
+      <noteref hlink="_n0020"/>
+      <noteref hlink="_n0021"/>
+      <tagref hlink="_t0003"/>
+    </person>
+    <person handle="_i0019" change="1767225600" id="I0019">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Isaac</first>
+        <surname>Greaves</surname>
+      </name>
+      <eventref hlink="_e0038" role="Primary"/>
+      <eventref hlink="_e0039" role="Primary"/>
+      <eventref hlink="_e0040" role="Primary"/>
+      <attribute type="Ancestor proof" value="Proven">
+        <citationref hlink="_c0046"/>
+      </attribute>
+      <childof hlink="_f0010"/>
+      <parentin hlink="_f0009"/>
+      <noteref hlink="_n0022"/>
+      <noteref hlink="_n0023"/>
+      <tagref hlink="_t0003"/>
+    </person>
+    <person handle="_i0020" change="1767225600" id="I0020">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Josiah</first>
+        <surname>Greaves</surname>
+      </name>
+      <eventref hlink="_e0041" role="Primary"/>
+      <eventref hlink="_e0042" role="Primary"/>
+      <attribute type="Ancestor proof" value="Probable">
+        <citationref hlink="_c0049"/>
+      </attribute>
+      <parentin hlink="_f0010"/>
+      <noteref hlink="_n0024"/>
+      <noteref hlink="_n0025"/>
+      <noteref hlink="_n0026"/>
+      <tagref hlink="_t0002"/>
+      <tagref hlink="_t0003"/>
+    </person>
+    <person handle="_i0021" change="1767225600" id="I0021">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Peter</first>
+        <surname>Brannock</surname>
+      </name>
+      <eventref hlink="_e0043" role="Primary"/>
+      <eventref hlink="_e0044" role="Primary"/>
+      <attribute type="Ancestor proof" value="Possible">
+        <citationref hlink="_c0052"/>
+      </attribute>
+      <parentin hlink="_f0011"/>
+      <noteref hlink="_n0027"/>
+      <noteref hlink="_n0028"/>
+    </person>
+    <person handle="_i0022" change="1767225600" id="I0022">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Ann</first>
+        <surname>Fennimore</surname>
+      </name>
+      <eventref hlink="_e0045" role="Primary"/>
+      <eventref hlink="_e0046" role="Primary"/>
+      <parentin hlink="_f0011"/>
+    </person>
+    <person handle="_i0023" change="1767225600" id="I0023">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>William</first>
+        <surname>Tolliver</surname>
+      </name>
+      <eventref hlink="_e0047" role="Primary"/>
+      <eventref hlink="_e0048" role="Primary"/>
+      <parentin hlink="_f0012"/>
+    </person>
+    <person handle="_i0024" change="1767225600" id="I0024">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Robert</first>
+        <surname>Penhallow</surname>
+      </name>
+      <eventref hlink="_e0049" role="Primary"/>
+      <eventref hlink="_e0050" role="Primary"/>
+      <parentin hlink="_f0013"/>
+    </person>
+    <person handle="_i0025" change="1767225600" id="I0025">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Jane</first>
+        <surname>Ellery</surname>
+      </name>
+      <eventref hlink="_e0051" role="Primary"/>
+      <eventref hlink="_e0052" role="Primary"/>
+      <parentin hlink="_f0013"/>
+    </person>
+    <person handle="_i0026" change="1767225600" id="I0026">
+      <gender>M</gender>
+      <name type="Birth Name">
+        <first>Erik</first>
+        <surname>Lindqvist</surname>
+      </name>
+      <eventref hlink="_e0053" role="Primary"/>
+      <eventref hlink="_e0054" role="Primary"/>
+      <attribute type="Ancestor proof" value="Proven">
+        <citationref hlink="_c0013"/>
+      </attribute>
+      <attribute type="Birthplace proof" value="Probable">
+        <citationref hlink="_c0013"/>
+      </attribute>
+      <attribute type="Arrival proof" value="Probable">
+        <citationref hlink="_c0013"/>
+      </attribute>
+      <parentin hlink="_f0014"/>
+      <noteref hlink="_n0029"/>
+      <tagref hlink="_t0001"/>
+    </person>
+    <person handle="_i0027" change="1767225600" id="I0027">
+      <gender>F</gender>
+      <name type="Birth Name">
+        <first>Anna</first>
+        <surname>Halvorsen</surname>
+      </name>
+      <eventref hlink="_e0055" role="Primary"/>
+      <eventref hlink="_e0056" role="Primary"/>
+      <attribute type="Ancestor proof" value="Proven">
+        <citationref hlink="_c0013"/>
+      </attribute>
+      <attribute type="Birthplace proof" value="Probable">
+        <citationref hlink="_c0013"/>
+      </attribute>
+      <attribute type="Arrival proof" value="Possible">
+        <citationref hlink="_c0065"/>
+      </attribute>
+      <parentin hlink="_f0014"/>
+      <noteref hlink="_n0030"/>
+      <tagref hlink="_t0001"/>
+    </person>
+  </people>
+  <families>
+    <family handle="_f0001" change="1767225600" id="F0001">
+      <rel type="Married"/>
+      <father hlink="_i0002"/>
+      <mother hlink="_i0003"/>
+      <childref hlink="_i0001"/>
+    </family>
+    <family handle="_f0002" change="1767225600" id="F0002">
+      <rel type="Married"/>
+      <father hlink="_i0005"/>
+      <mother hlink="_i0006"/>
+      <childref hlink="_i0002"/>
+      <childref hlink="_i0004"/>
+    </family>
+    <family handle="_f0003" change="1767225600" id="F0003">
+      <rel type="Married"/>
+      <father hlink="_i0007"/>
+      <mother hlink="_i0008"/>
+      <childref hlink="_i0003"/>
+    </family>
+    <family handle="_f0004" change="1767225600" id="F0004">
+      <rel type="Married"/>
+      <father hlink="_i0009"/>
+      <mother hlink="_i0010"/>
+      <eventref hlink="_e0018" role="Family"/>
+      <childref hlink="_i0005"/>
+    </family>
+    <family handle="_f0005" change="1767225600" id="F0005">
+      <rel type="Married"/>
+      <father hlink="_i0011"/>
+      <mother hlink="_i0012"/>
+      <childref hlink="_i0006"/>
+    </family>
+    <family handle="_f0006" change="1767225600" id="F0006">
+      <rel type="Married"/>
+      <father hlink="_i0013"/>
+      <mother hlink="_i0014"/>
+      <childref hlink="_i0007"/>
+    </family>
+    <family handle="_f0007" change="1767225600" id="F0007">
+      <rel type="Married"/>
+      <father hlink="_i0015"/>
+      <mother hlink="_i0016"/>
+      <childref hlink="_i0008"/>
+    </family>
+    <family handle="_f0008" change="1767225600" id="F0008">
+      <rel type="Married"/>
+      <father hlink="_i0017"/>
+      <mother hlink="_i0018"/>
+      <childref hlink="_i0009"/>
+    </family>
+    <family handle="_f0009" change="1767225600" id="F0009">
+      <rel type="Married"/>
+      <father hlink="_i0019"/>
+      <childref hlink="_i0018"/>
+    </family>
+    <family handle="_f0010" change="1767225600" id="F0010">
+      <rel type="Married"/>
+      <father hlink="_i0020"/>
+      <childref hlink="_i0019"/>
+    </family>
+    <family handle="_f0011" change="1767225600" id="F0011">
+      <rel type="Married"/>
+      <father hlink="_i0021"/>
+      <mother hlink="_i0022"/>
+      <childref hlink="_i0010"/>
+    </family>
+    <family handle="_f0012" change="1767225600" id="F0012">
+      <rel type="Married"/>
+      <father hlink="_i0023"/>
+      <childref hlink="_i0011"/>
+    </family>
+    <family handle="_f0013" change="1767225600" id="F0013">
+      <rel type="Married"/>
+      <father hlink="_i0024"/>
+      <mother hlink="_i0025"/>
+      <childref hlink="_i0013"/>
+    </family>
+    <family handle="_f0014" change="1767225600" id="F0014">
+      <rel type="Married"/>
+      <father hlink="_i0026"/>
+      <mother hlink="_i0027"/>
+      <childref hlink="_i0016"/>
+    </family>
+  </families>
+  <citations>
+    <citation handle="_c0001" change="1767225600" id="C0001">
+      <page>Family knowledge.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0002" change="1767225600" id="C0002">
+      <page>Family knowledge.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0003" change="1767225600" id="C0003">
+      <page>Family knowledge.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0004" change="1767225600" id="C0004">
+      <page>Family knowledge.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0005" change="1767225600" id="C0005">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0006" change="1767225600" id="C0006">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0007" change="1767225600" id="C0007">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0008" change="1767225600" id="C0008">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0009" change="1767225600" id="C0009">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0010" change="1767225600" id="C0010">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0011" change="1767225600" id="C0011">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0012" change="1767225600" id="C0012">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0013" change="1767225600" id="C0013">
+      <page>1930 census, Albion County, Ohio, Millbrook, ED 12, sheet 4A, household of Samuel Ashgrove, son Thomas age 5; image read; accessed 2026-01-10.</page>
+      <confidence>3</confidence>
+      <sourceref hlink="_s0002"/>
+    </citation>
+    <citation handle="_c0014" change="1767225600" id="C0014">
+      <page>Samuel Ashgrove, 5 Feb 1960.</page>
+      <confidence>4</confidence>
+      <sourceref hlink="_s0003"/>
+    </citation>
+    <citation handle="_c0015" change="1767225600" id="C0015">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0016" change="1767225600" id="C0016">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0017" change="1767225600" id="C0017">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0018" change="1767225600" id="C0018">
+      <page>Marriage of Samuel Ashgrove and Clara Brannock, 11 June 1921; image read.</page>
+      <confidence>4</confidence>
+      <sourceref hlink="_s0004"/>
+    </citation>
+    <citation handle="_c0019" change="1767225600" id="C0019">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0020" change="1767225600" id="C0020">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0021" change="1767225600" id="C0021">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0022" change="1767225600" id="C0022">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0023" change="1767225600" id="C0023">
+      <page>Manifest of 2 May 1910, line 14, Edith Kettering age 8; image read.</page>
+      <confidence>3</confidence>
+      <sourceref hlink="_s0005"/>
+    </citation>
+    <citation handle="_c0024" change="1767225600" id="C0024">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0025" change="1767225600" id="C0025">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0026" change="1767225600" id="C0026">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0027" change="1767225600" id="C0027">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0028" change="1767225600" id="C0028">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0029" change="1767225600" id="C0029">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0030" change="1767225600" id="C0030">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0031" change="1767225600" id="C0031">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0032" change="1767225600" id="C0032">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0033" change="1767225600" id="C0033">
+      <page>Frederick Quennell, age 8, arriving at New York, 3 April 1905; image read.</page>
+      <confidence>3</confidence>
+      <sourceref hlink="_s0005"/>
+    </citation>
+    <citation handle="_c0034" change="1767225600" id="C0034">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0035" change="1767225600" id="C0035">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0036" change="1767225600" id="C0036">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0037" change="1767225600" id="C0037">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0038" change="1767225600" id="C0038">
+      <page>1900 census, Albion County, Ohio: John Ashgrove, born England, immigrated 1887.</page>
+      <confidence>3</confidence>
+      <sourceref hlink="_s0002"/>
+    </citation>
+    <citation handle="_c0039" change="1767225600" id="C0039">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0040" change="1767225600" id="C0040">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0041" change="1767225600" id="C0041">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0042" change="1767225600" id="C0042">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0043" change="1767225600" id="C0043">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0044" change="1767225600" id="C0044">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0045" change="1767225600" id="C0045">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0046" change="1767225600" id="C0046">
+      <page>Will of Isaac Greaves, Book 7 p. 112: &quot;to my daughter Sarah&quot;; image read.</page>
+      <confidence>4</confidence>
+      <sourceref hlink="_s0006"/>
+    </citation>
+    <citation handle="_c0047" change="1767225600" id="C0047">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0048" change="1767225600" id="C0048">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0049" change="1767225600" id="C0049">
+      <page>Estate of Josiah Greaves, 1849: heirs include son Isaac.</page>
+      <confidence>2</confidence>
+      <sourceref hlink="_s0006"/>
+    </citation>
+    <citation handle="_c0050" change="1767225600" id="C0050">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0051" change="1767225600" id="C0051">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0052" change="1767225600" id="C0052">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0053" change="1767225600" id="C0053">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0054" change="1767225600" id="C0054">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0055" change="1767225600" id="C0055">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0056" change="1767225600" id="C0056">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0057" change="1767225600" id="C0057">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0058" change="1767225600" id="C0058">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0059" change="1767225600" id="C0059">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0060" change="1767225600" id="C0060">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0061" change="1767225600" id="C0061">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0062" change="1767225600" id="C0062">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0063" change="1767225600" id="C0063">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0064" change="1767225600" id="C0064">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+    <citation handle="_c0065" change="1767225600" id="C0065">
+      <page>Carried over from an earlier family tree with no source.</page>
+      <confidence>0</confidence>
+      <sourceref hlink="_s0001"/>
+    </citation>
+  </citations>
+  <sources>
+    <source handle="_s0001" change="1767225600" id="S0001">
+      <stitle>Earlier family trees</stitle>
+    </source>
+    <source handle="_s0002" change="1767225600" id="S0002">
+      <stitle>United States Census, population schedules</stitle>
+    </source>
+    <source handle="_s0003" change="1767225600" id="S0003">
+      <stitle>Albion County, Ohio, Death Register</stitle>
+    </source>
+    <source handle="_s0004" change="1767225600" id="S0004">
+      <stitle>Millbrook Presbyterian Church Register</stitle>
+    </source>
+    <source handle="_s0005" change="1767225600" id="S0005">
+      <stitle>New York, Passenger Arrival Lists</stitle>
+    </source>
+    <source handle="_s0006" change="1767225600" id="S0006">
+      <stitle>Harlow County, Pennsylvania, Will Books</stitle>
+    </source>
+  </sources>
+  <places>
+    <placeobj handle="_p0001" change="1767225600" id="P0001" type="Country">
+      <ptitle>USA</ptitle>
+      <pname value="USA"/>
+      <coord long="-98.6" lat="39.8"/>
+    </placeobj>
+    <placeobj handle="_p0002" change="1767225600" id="P0002" type="State">
+      <ptitle>Ohio, USA</ptitle>
+      <pname value="Ohio"/>
+      <coord long="-82.8" lat="40.4"/>
+      <placeref hlink="_p0001"/>
+    </placeobj>
+    <placeobj handle="_p0003" change="1767225600" id="P0003" type="County">
+      <ptitle>Albion County, Ohio, USA</ptitle>
+      <pname value="Albion County"/>
+      <coord long="-82.2" lat="40.1"/>
+      <placeref hlink="_p0002"/>
+    </placeobj>
+    <placeobj handle="_p0004" change="1767225600" id="P0004" type="City">
+      <ptitle>Millbrook, Albion County, Ohio, USA</ptitle>
+      <pname value="Millbrook"/>
+      <coord long="-82.25" lat="40.12"/>
+      <placeref hlink="_p0003"/>
+    </placeobj>
+    <placeobj handle="_p0005" change="1767225600" id="P0005" type="City">
+      <ptitle>Ridgeway, Albion County, Ohio, USA</ptitle>
+      <pname value="Ridgeway"/>
+      <coord long="-82.1" lat="40.2"/>
+      <placeref hlink="_p0003"/>
+    </placeobj>
+    <placeobj handle="_p0006" change="1767225600" id="P0006" type="State">
+      <ptitle>Pennsylvania, USA</ptitle>
+      <pname value="Pennsylvania"/>
+      <coord long="-77.8" lat="40.9"/>
+      <placeref hlink="_p0001"/>
+    </placeobj>
+    <placeobj handle="_p0007" change="1767225600" id="P0007" type="County">
+      <ptitle>Harlow County, Pennsylvania, USA</ptitle>
+      <pname value="Harlow County"/>
+      <coord long="-78.0" lat="40.5"/>
+      <placeref hlink="_p0006"/>
+    </placeobj>
+    <placeobj handle="_p0008" change="1767225600" id="P0008" type="City">
+      <ptitle>Cedar Ford, Harlow County, Pennsylvania, USA</ptitle>
+      <pname value="Cedar Ford"/>
+      <coord long="-78.05" lat="40.52"/>
+      <placeref hlink="_p0007"/>
+    </placeobj>
+    <placeobj handle="_p0009" change="1767225600" id="P0009" type="Country">
+      <ptitle>Colony of Pennsylvania</ptitle>
+      <pname value="Colony of Pennsylvania"/>
+    </placeobj>
+    <placeobj handle="_p0010" change="1767225600" id="P0010" type="County">
+      <ptitle>Harlow County, Colony of Pennsylvania</ptitle>
+      <pname value="Harlow County"/>
+      <placeref hlink="_p0009"/>
+    </placeobj>
+    <placeobj handle="_p0011" change="1767225600" id="P0011" type="Country">
+      <ptitle>England</ptitle>
+      <pname value="England"/>
+      <coord long="-1.5" lat="52.4"/>
+    </placeobj>
+    <placeobj handle="_p0012" change="1767225600" id="P0012" type="City">
+      <ptitle>Kestrel, England</ptitle>
+      <pname value="Kestrel"/>
+      <coord long="-4.9" lat="50.4"/>
+      <placeref hlink="_p0011"/>
+    </placeobj>
+    <placeobj handle="_p0013" change="1767225600" id="P0013" type="Country">
+      <ptitle>Germany</ptitle>
+      <pname value="Germany"/>
+      <coord long="10.4" lat="51.2"/>
+    </placeobj>
+    <placeobj handle="_p0014" change="1767225600" id="P0014" type="City">
+      <ptitle>Larkspur, Germany</ptitle>
+      <pname value="Larkspur"/>
+      <coord long="8.7" lat="50.1"/>
+      <placeref hlink="_p0013"/>
+    </placeobj>
+    <placeobj handle="_p0015" change="1767225600" id="P0015" type="Country">
+      <ptitle>Sweden</ptitle>
+      <pname value="Sweden"/>
+      <coord long="18.6" lat="60.1"/>
+    </placeobj>
+    <placeobj handle="_p0016" change="1767225600" id="P0016" type="Country">
+      <ptitle>Norway</ptitle>
+      <pname value="Norway"/>
+      <coord long="8.5" lat="60.5"/>
+    </placeobj>
+    <placeobj handle="_p0017" change="1767225600" id="P0017" type="State">
+      <ptitle>New York, USA</ptitle>
+      <pname value="New York"/>
+      <coord long="-75.5" lat="42.9"/>
+      <placeref hlink="_p0001"/>
+    </placeobj>
+    <placeobj handle="_p0018" change="1767225600" id="P0018" type="City">
+      <ptitle>New York, New York, USA</ptitle>
+      <pname value="New York"/>
+      <coord long="-74.0" lat="40.71"/>
+      <placeref hlink="_p0017"/>
+    </placeobj>
+  </places>
+  <objects>
+    <object handle="_o0001" change="1767225600" id="O0001">
+      <file src="research/proofs/quennell-arrival.md" mime="text/markdown" checksum="06d06c9eb9880795e043191953b4325b" description="When Frederick Quennell came to America"/>
+    </object>
+    <object handle="_o0002" change="1767225600" id="O0002">
+      <file src="research/proofs/ashgrove-immigrant.md" mime="text/markdown" checksum="1337170fff56e33499e80eb083161600" description="John Ashgrove, the immigrant"/>
+    </object>
+  </objects>
+  <notes>
+    <note handle="_n0001" change="1767225600" id="N0001" type="Proof statement">
+      <text>2026-01-10: Samuel is Thomas's father: the 1930 census names Thomas as his son, and Thomas's death record names him.</text>
+    </note>
+    <note handle="_n0002" change="1767225600" id="N0002" type="Research">
+      <text>2026-01-10: searched the 1900-1950 censuses, the death register, the church register.</text>
+    </note>
+    <note handle="_n0003" change="1767225600" id="N0003" type="Proof statement">
+      <text>2026-01-10: Clara is Thomas's mother: the 1930 census lists her as Samuel's wife with Thomas their son.</text>
+    </note>
+    <note handle="_n0004" change="1767225600" id="N0004" type="Research">
+      <text>2026-01-10: searched the 1900-1950 censuses and the death register.</text>
+    </note>
+    <note handle="_n0005" change="1767225600" id="N0005" type="Proof statement">
+      <text>2026-01-10: James is Helen's father: her birth record names him.</text>
+    </note>
+    <note handle="_n0006" change="1767225600" id="N0006" type="Research">
+      <text>2026-01-10: searched the 1900-1950 censuses.</text>
+    </note>
+    <note handle="_n0007" change="1767225600" id="N0007" type="Proof statement">
+      <text>2026-01-10: Edith is Helen's mother: the 1930 census lists Helen as her daughter.</text>
+    </note>
+    <note handle="_n0008" change="1767225600" id="N0008" type="Research">
+      <text>2026-01-10: searched the passenger lists, the 1910-1950 censuses, the naturalization index.</text>
+    </note>
+    <note handle="_n0009" change="1767225600" id="N0009" type="Proof statement">
+      <text>2026-01-10: Henry is Walter's father: Walter's death certificate names him.</text>
+    </note>
+    <note handle="_n0010" change="1767225600" id="N0010" type="Research">
+      <text>2026-01-10: searched the 1900-1950 censuses and the will books.</text>
+    </note>
+    <note handle="_n0011" change="1767225600" id="N0011" type="Proof statement">
+      <text>2026-01-10: Alice is Walter's mother: Walter's death certificate names her.</text>
+    </note>
+    <note handle="_n0012" change="1767225600" id="N0012" type="Research">
+      <text>2026-01-10: searched the 1910-1950 censuses.</text>
+    </note>
+    <note handle="_n0013" change="1767225600" id="N0013" type="Proof statement">
+      <text>2026-01-10: Frederick is Margaret's father: the 1940 census names her as his daughter.</text>
+    </note>
+    <note handle="_n0014" change="1767225600" id="N0014" type="Research">
+      <text>2026-01-10: searched the passenger lists and the 1910-1950 censuses.</text>
+    </note>
+    <note handle="_n0015" change="1767225600" id="N0015" type="Proof statement">
+      <text>2026-01-10: Mary is Margaret's mother: the 1940 census names her as Frederick's wife and Margaret's mother.</text>
+    </note>
+    <note handle="_n0016" change="1767225600" id="N0016" type="Research">
+      <text>2026-01-10: searched the 1910-1950 censuses.</text>
+    </note>
+    <note handle="_n0017" change="1767225600" id="N0017" type="Proof statement">
+      <text>2026-01-10: John is Samuel's father: the 1900 census household; no record states it.</text>
+    </note>
+    <note handle="_n0018" change="1767225600" id="N0018" type="To Do">
+      <text>2026-01-10: find John's naturalization papers in the Albion County court records (courthouse).</text>
+    </note>
+    <note handle="_n0019" change="1767225600" id="N0019" type="Research">
+      <text>2026-01-10: searched the 1900-1930 censuses and the death register.</text>
+    </note>
+    <note handle="_n0020" change="1767225600" id="N0020" type="Proof statement">
+      <text>2026-01-10: Sarah is Samuel's mother: the 1900 census household.</text>
+    </note>
+    <note handle="_n0021" change="1767225600" id="N0021" type="Research">
+      <text>2026-01-10: searched the 1870-1940 censuses.</text>
+    </note>
+    <note handle="_n0022" change="1767225600" id="N0022" type="Proof statement">
+      <text>2026-01-10: Isaac is Sarah's father: his will names her as his daughter.</text>
+    </note>
+    <note handle="_n0023" change="1767225600" id="N0023" type="Research">
+      <text>2026-01-10: searched the 1850-1900 censuses and the will books.</text>
+    </note>
+    <note handle="_n0024" change="1767225600" id="N0024" type="Proof statement">
+      <text>2026-01-10: Josiah is Isaac's father: the estate's heirs list, read in an abstract.</text>
+    </note>
+    <note handle="_n0025" change="1767225600" id="N0025" type="To Do">
+      <text>2026-01-10: read the estate file itself in the Harlow County orphans' court (courthouse).</text>
+    </note>
+    <note handle="_n0026" change="1767225600" id="N0026" type="Research">
+      <text>2026-01-10: searched the 1790-1840 censuses, the tax lists and the will books.</text>
+    </note>
+    <note handle="_n0027" change="1767225600" id="N0027" type="Proof statement">
+      <text>2026-01-10: Peter as Clara's father rests on one family tree; no record found yet.</text>
+    </note>
+    <note handle="_n0028" change="1767225600" id="N0028" type="To Do">
+      <text>2026-01-10: find Clara's 1898 birth in the Albion County probate court birth register (courthouse).</text>
+    </note>
+    <note handle="_n0029" change="1767225600" id="N0029" type="Proof statement">
+      <text>2026-01-10: Erik is Mary's father: the 1910 census names her as his daughter.</text>
+    </note>
+    <note handle="_n0030" change="1767225600" id="N0030" type="Proof statement">
+      <text>2026-01-10: Anna is Mary's mother: the 1910 census names her as Erik's wife and Mary's mother.</text>
+    </note>
+    <note handle="_n0031" change="1767225600" id="N0031" type="Research">
+      <text>2026-01-10: the search is written up in research/log/2026-01-10-ashgrove.md.</text>
+    </note>
+  </notes>
+</database>
