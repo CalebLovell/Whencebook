@@ -386,7 +386,7 @@ export function AppShell({
 							rail && "lg:hidden",
 						)}
 					>
-						<Logo className="size-5 shrink-0 text-accent" />
+						<Logo className="size-6 shrink-0 text-accent" />
 						<span className="truncate">{SITE_NAME}</span>
 					</Link>
 					<IconButton
