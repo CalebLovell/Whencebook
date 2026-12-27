@@ -17,7 +17,6 @@ import {
 	Scale,
 	Search,
 	Sun,
-	TreePine,
 	Users,
 	X,
 } from "lucide-react";
@@ -34,6 +33,7 @@ import {
 import { SiteSearch } from "~/components/site-search.tsx";
 import { FilterRow } from "~/components/ui/filter.tsx";
 import { IconButton } from "~/components/ui/icon-button.tsx";
+import { Logo } from "~/components/ui/logo.tsx";
 import { Popover } from "~/components/ui/popover.tsx";
 import { SITE_NAME } from "~/lib/site.ts";
 import { cn } from "~/lib/utils.ts";
@@ -386,10 +386,7 @@ export function AppShell({
 							rail && "lg:hidden",
 						)}
 					>
-						<TreePine
-							aria-hidden="true"
-							className="size-5 shrink-0 text-accent"
-						/>
+						<Logo className="size-5 shrink-0 text-accent" />
 						<span className="truncate">{SITE_NAME}</span>
 					</Link>
 					<IconButton
