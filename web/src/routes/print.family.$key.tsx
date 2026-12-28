@@ -35,9 +35,9 @@ function FamilySheet() {
 		<>
 			<PrintStyles orientation="portrait" flow />
 			<div className="flow text-[13px] leading-[1.3]">
-				<header className="mb-3 border-black border-b pb-2">
+				<header className="mb-3 border-b border-black pb-2">
 					<h1
-						className="m-0 font-bold text-[24px] leading-tight"
+						className="m-0 text-[24px] leading-tight font-bold"
 						style={{ fontFamily: "Georgia, serif" }}
 					>
 						The family of {root.person.name}
@@ -115,7 +115,7 @@ function Branch({
 				</div>
 			</div>
 			{node.unions.some((union) => union.children.length > 0) ? (
-				<div className="ml-[6px] border-black border-l pl-[14px]">
+				<div className="ml-[6px] border-l border-black pl-[14px]">
 					{node.unions.flatMap((union, index) => [
 						node.unions.length > 1 && union.children.length > 0 ? (
 							<div

@@ -8,6 +8,7 @@ export function getRouter() {
 	return createRouter({
 		routeTree,
 		context: { queryClient },
+		// biome-ignore lint/correctness/noComponentHookFactories: the router is made once for each page load
 		Wrap: ({ children }) => (
 			<QueryClientProvider client={queryClient}>{children}</QueryClientProvider>
 		),

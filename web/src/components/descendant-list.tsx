@@ -20,7 +20,7 @@ export const TreeContext = createContext<{ query: string; mode: OpenMode }>({
 
 export function DescendantLegend() {
 	return (
-		<ul className="m-0 flex list-none flex-wrap items-center gap-x-3 gap-y-1 p-0 text-muted text-xs">
+		<ul className="text-muted m-0 flex list-none flex-wrap items-center gap-x-3 gap-y-1 p-0 text-xs">
 			<li className="flex items-center gap-1.5">
 				<LivingDot /> Living (no death recorded)
 			</li>
@@ -30,7 +30,7 @@ export function DescendantLegend() {
 			<li className="flex items-center gap-1.5">
 				<span
 					aria-hidden="true"
-					className="inline-block h-3 w-5 rounded border border-rule-strong bg-wash"
+					className="border-rule-strong bg-wash inline-block h-3 w-5 rounded border"
 				/>
 				Our direct line
 			</li>
@@ -42,18 +42,18 @@ function LivingDot() {
 	return (
 		<span
 			aria-hidden="true"
-			className="inline-block size-2 shrink-0 rounded-full bg-immigrant"
+			className="bg-immigrant inline-block size-2 shrink-0 rounded-full"
 		/>
 	);
 }
 
 export function BranchTree({ branch }: { branch: DescendantBranch }) {
 	return (
-		<section className="overflow-x-auto border-rule border-t pt-3">
-			<h3 className="m-0 font-display font-semibold text-base">
+		<section className="border-rule overflow-x-auto border-t pt-3">
+			<h3 className="font-display m-0 text-base font-semibold">
 				{branch.label}
 			</h3>
-			<p className="m-0 mb-1 text-muted text-xs">{branch.subtitle}</p>
+			<p className="text-muted m-0 mb-1 text-xs">{branch.subtitle}</p>
 			<ul className="m-0 list-none p-0">
 				{branch.roots.map((node) => (
 					<TreeNode key={node.person.id} node={node} depth={0} />
@@ -86,7 +86,7 @@ function TreeNode({ node, depth }: { node: DescendantNode; depth: number }) {
 			className={cn(
 				"relative",
 				depth > 0 &&
-					"before:absolute before:top-0 before:bottom-0 before:-left-4 before:border-rule-strong before:border-l after:absolute after:top-4 after:-left-4 after:w-3 after:border-rule-strong after:border-t last:before:bottom-auto last:before:h-4",
+					"before:border-rule-strong after:border-rule-strong before:absolute before:top-0 before:bottom-0 before:-left-4 before:border-l after:absolute after:top-4 after:-left-4 after:w-3 after:border-t last:before:bottom-auto last:before:h-4",
 			)}
 		>
 			<div className="flex items-start gap-x-2 py-0.5">
@@ -96,7 +96,7 @@ function TreeNode({ node, depth }: { node: DescendantNode; depth: number }) {
 						onClick={() => setOpen(!open)}
 						aria-expanded={open}
 						aria-label={`${open ? "Hide" : "Show"} ${node.person.name}'s children`}
-						className="mt-0.5 -ml-1 inline-flex size-6 shrink-0 cursor-pointer items-center justify-center rounded text-muted hover:bg-wash hover:text-ink"
+						className="text-muted hover:bg-wash hover:text-ink mt-0.5 -ml-1 inline-flex size-6 shrink-0 cursor-pointer items-center justify-center rounded"
 					>
 						{open ? (
 							<ChevronDown aria-hidden="true" className="size-4" />
@@ -140,7 +140,7 @@ function TreeNode({ node, depth }: { node: DescendantNode; depth: number }) {
 						union.children.length === 0 ? null : several && union.spouse ? (
 							// biome-ignore lint/suspicious/noArrayIndexKey: unions keep their order
 							<li key={index}>
-								<span className="block py-0.5 text-muted text-xs italic">
+								<span className="text-muted block py-0.5 text-xs italic">
 									with {union.spouse.name}
 								</span>
 								<ul className="m-0 list-none p-0">
@@ -173,7 +173,7 @@ function SpouseTag({ union }: { union: DescendantUnion }) {
 	if (!union.spouse) return null;
 	return (
 		<span className="inline-flex max-w-full flex-wrap items-center gap-x-1.5">
-			<span className="whitespace-nowrap text-muted text-xs">
+			<span className="text-muted text-xs whitespace-nowrap">
 				m.{union.marriage ? ` ${union.marriage}` : ""}
 			</span>
 			<PersonTag person={union.spouse} badge="" />
@@ -202,7 +202,7 @@ function PersonTag({
 			className={cn(
 				"relative inline-flex max-w-full items-baseline gap-1.5 overflow-hidden rounded-md border border-transparent px-2 py-0.5",
 				person.onPath && "border-rule-strong bg-wash",
-				person.isHome && "border-accent ring-1 ring-accent",
+				person.isHome && "border-accent ring-accent ring-1",
 				hit &&
 					"border-accent bg-[color-mix(in_srgb,var(--accent)_18%,transparent)]",
 			)}
@@ -221,7 +221,7 @@ function PersonTag({
 				<Link
 					to="/people/$personKey"
 					params={{ personKey: person.href }}
-					className="font-display text-[1.05rem] text-ink no-underline hover:text-accent hover:underline hover:underline-offset-2"
+					className="font-display text-ink hover:text-accent text-[1.05rem] no-underline hover:underline hover:underline-offset-2"
 				>
 					{person.name}
 				</Link>
@@ -237,12 +237,12 @@ function PersonTag({
 				</span>
 			)}
 			{person.years ? (
-				<span className="whitespace-nowrap text-muted text-xs tabular-nums">
+				<span className="text-muted text-xs whitespace-nowrap tabular-nums">
 					{person.years}
 				</span>
 			) : null}
 			{badge ? (
-				<span className="rounded-full border border-rule-strong px-1.5 text-muted text-xs">
+				<span className="border-rule-strong text-muted rounded-full border px-1.5 text-xs">
 					{badge}
 				</span>
 			) : null}

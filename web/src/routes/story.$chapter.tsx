@@ -73,9 +73,9 @@ function ChapterPage() {
 		<PageFrame bare>
 			<div
 				aria-hidden="true"
-				className="reading-progress fixed inset-x-0 top-0 z-30 h-0.5 origin-left bg-accent"
+				className="reading-progress bg-accent fixed inset-x-0 top-0 z-30 h-0.5 origin-left"
 			/>
-			<div className="mx-auto flex w-full max-w-[84rem] animate-fade-in flex-col gap-8">
+			<div className="animate-fade-in mx-auto flex w-full max-w-[84rem] flex-col gap-8">
 				<Crumbs>
 					<Link to="/story">The family history</Link>
 					<span>
@@ -87,15 +87,15 @@ function ChapterPage() {
 					segments={chapter.segments}
 					header={
 						<header className="mx-auto w-full max-w-[68ch]">
-							<h1 className="m-0 text-balance font-display font-medium text-4xl leading-[1.05] tracking-[-0.01em] sm:text-6xl">
+							<h1 className="font-display m-0 text-4xl leading-[1.05] font-medium tracking-[-0.01em] text-balance sm:text-6xl">
 								{chapter.title}
 							</h1>
 							{chapter.subtitle ? (
-								<p className="m-0 mt-3 text-pretty font-display text-muted text-xl italic">
+								<p className="font-display text-muted m-0 mt-3 text-xl text-pretty italic">
 									{chapter.subtitle}
 								</p>
 							) : null}
-							<p className="m-0 mt-3 text-muted text-sm">
+							<p className="text-muted m-0 mt-3 text-sm">
 								{readingMinutes(chapter.words)} min read
 							</p>
 							{contents.length > 2 ? (
@@ -142,14 +142,14 @@ function contentsOf(blocks: Block[]): ContentsEntry[] {
 /** A table of contents from the headings, folded until asked for. */
 function ChapterContents({ sections }: { sections: ContentsEntry[] }) {
 	return (
-		<details className="group mt-5 rounded-xl border border-rule bg-surface px-4 py-3">
-			<summary className="flex cursor-pointer list-none items-center gap-2 font-medium text-accent [&::-webkit-details-marker]:hidden">
+		<details className="group border-rule bg-surface mt-5 rounded-xl border px-4 py-3">
+			<summary className="text-accent flex cursor-pointer list-none items-center gap-2 font-medium [&::-webkit-details-marker]:hidden">
 				<ChevronRight
 					aria-hidden="true"
 					className="size-3.5 shrink-0 transition-transform group-open:rotate-90"
 				/>
 				In this chapter
-				<span className="ml-auto font-normal text-muted text-sm">
+				<span className="text-muted ml-auto text-sm font-normal">
 					{sections.length} sections
 				</span>
 			</summary>
@@ -157,7 +157,7 @@ function ChapterContents({ sections }: { sections: ContentsEntry[] }) {
 				<ol className="m-0 flex list-none flex-col gap-2 p-0 text-sm">
 					{sections.map((section) => (
 						<li key={section.id}>
-							<a href={`#${section.id}`} className="font-medium text-accent">
+							<a href={`#${section.id}`} className="text-accent font-medium">
 								{section.text}
 							</a>
 							{section.children.length ? (
@@ -370,7 +370,7 @@ function ChapterNav({
 	return (
 		<nav
 			aria-label="Chapters"
-			className="mx-auto flex w-full max-w-[68ch] flex-wrap justify-between gap-page border-rule border-t pt-page"
+			className="gap-page border-rule pt-page mx-auto flex w-full max-w-[68ch] flex-wrap justify-between border-t"
 		>
 			{previous ? (
 				<ButtonLink

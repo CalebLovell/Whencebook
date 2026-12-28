@@ -209,7 +209,7 @@ const Slices = memo(function Slices({
 						strokeWidth={selected ? 3 : 1.25}
 						strokeDasharray={unknown && !selected ? "3 3" : undefined}
 						className={cn(
-							"cursor-pointer outline-none transition-opacity hover:opacity-80 focus-visible:opacity-80",
+							"cursor-pointer transition-opacity outline-none hover:opacity-80 focus-visible:opacity-80",
 							faded(personOf(arc.slot)) && "opacity-15",
 						)}
 						{...chartHandlers(pointer, {

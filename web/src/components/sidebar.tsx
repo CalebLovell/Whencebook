@@ -169,7 +169,7 @@ function ThemeToggle({ rail }: { rail: boolean }) {
 				window.__setTheme?.(next);
 			}}
 			className={cn(
-				"flex h-9 w-full cursor-pointer items-center gap-3 rounded-lg px-2.5 text-muted text-sm hover:bg-wash hover:text-ink",
+				"text-muted hover:bg-wash hover:text-ink flex h-9 w-full cursor-pointer items-center gap-3 rounded-lg px-2.5 text-sm",
 				rail && "lg:justify-center lg:px-0",
 			)}
 		>
@@ -365,14 +365,14 @@ export function AppShell({
 				tabIndex={-1}
 				onClick={() => setDrawerOpen(false)}
 				className={cn(
-					"fixed inset-0 z-30 bg-ink/30 transition-opacity lg:hidden",
+					"bg-ink/30 fixed inset-0 z-30 transition-opacity lg:hidden",
 					drawerOpen ? "opacity-100" : "pointer-events-none opacity-0",
 				)}
 			/>
 			<aside
 				aria-label="Menu"
 				className={cn(
-					"fixed inset-y-0 left-0 z-40 flex w-72 flex-col overflow-y-auto overflow-x-hidden border-rule border-r bg-surface [scrollbar-width:thin]",
+					"border-rule bg-surface fixed inset-y-0 left-0 z-40 flex w-72 [scrollbar-width:thin] flex-col overflow-x-hidden overflow-y-auto border-r",
 					drawerOpen ? "translate-x-0" : "-translate-x-full max-lg:invisible",
 					"lg:translate-x-0",
 					rail ? "lg:w-14" : "lg:w-60",
@@ -388,11 +388,11 @@ export function AppShell({
 					<Link
 						to="/"
 						className={cn(
-							"flex min-w-0 items-center gap-2 font-display font-semibold text-ink text-xl no-underline",
+							"font-display text-ink flex min-w-0 items-center gap-2 text-xl font-semibold no-underline",
 							rail && "lg:hidden",
 						)}
 					>
-						<Logo className="size-6 shrink-0 text-accent" />
+						<Logo className="text-accent size-6 shrink-0" />
 						<span className="truncate">{SITE_NAME}</span>
 					</Link>
 					<IconButton
@@ -429,7 +429,7 @@ export function AppShell({
 							{group.label ? (
 								<p
 									className={cn(
-										"m-0 px-2.5 pb-1 text-muted text-xs",
+										"text-muted m-0 px-2.5 pb-1 text-xs",
 										rail && "lg:hidden",
 									)}
 								>
@@ -444,9 +444,9 @@ export function AppShell({
 									title={rail ? page.label : undefined}
 									aria-current={isOn(page, pathname) ? "page" : undefined}
 									className={cn(
-										"flex h-9 pointer-coarse:h-11 items-center gap-3 rounded-lg px-2.5 text-[0.95rem] no-underline transition-colors",
+										"flex h-9 items-center gap-3 rounded-lg px-2.5 text-[0.95rem] no-underline transition-colors pointer-coarse:h-11",
 										isOn(page, pathname)
-											? "bg-accent-soft font-semibold text-accent"
+											? "bg-accent-soft text-accent font-semibold"
 											: "text-ink hover:bg-wash",
 										rail && "lg:justify-center lg:px-0",
 									)}
@@ -465,7 +465,7 @@ export function AppShell({
 				</nav>
 				<div
 					className={cn(
-						"mt-auto border-rule border-t px-2 py-2",
+						"border-rule mt-auto border-t px-2 py-2",
 						rail && "lg:px-1.5",
 					)}
 				>
@@ -479,11 +479,11 @@ export function AppShell({
 				{bare ? null : (
 					<header
 						ref={headerRef}
-						className="relative z-20 flex flex-col gap-2.5 border-rule border-b bg-paper px-page pt-3 pb-3 sm:sticky sm:top-0"
+						className="border-rule bg-paper px-page relative z-20 flex flex-col gap-2.5 border-b pt-3 pb-3 sm:sticky sm:top-0"
 					>
 						<div className="flex min-h-9 flex-wrap items-center gap-x-4 gap-y-2">
 							<div className="flex min-w-0 items-center gap-1 max-sm:w-full">
-								<h1 className="m-0 truncate text-nowrap font-display font-semibold text-2xl text-ink leading-tight">
+								<h1 className="font-display text-ink m-0 truncate text-2xl leading-tight font-semibold text-nowrap">
 									{title ?? SITE_NAME}
 								</h1>
 								{description && (
@@ -493,7 +493,7 @@ export function AppShell({
 										width={420}
 										iconOnly
 									>
-										<p className="m-0 text-pretty leading-relaxed">
+										<p className="m-0 leading-relaxed text-pretty">
 											{description}
 										</p>
 									</Popover>
@@ -522,14 +522,14 @@ export function AppShell({
 				)}
 				<main
 					id="main"
-					className="flex w-full flex-col gap-page p-page max-lg:pb-24"
+					className="gap-page p-page flex w-full flex-col max-lg:pb-24"
 				>
 					{children}
 				</main>
 			</div>
 			<nav
 				aria-label="Main pages"
-				className="fixed inset-x-0 bottom-0 z-20 grid grid-cols-5 border-rule border-t bg-surface pb-[env(safe-area-inset-bottom)] lg:hidden"
+				className="border-rule bg-surface fixed inset-x-0 bottom-0 z-20 grid grid-cols-5 border-t pb-[env(safe-area-inset-bottom)] lg:hidden"
 			>
 				{PHONE_PAGES.map((page) => (
 					<Link
@@ -539,7 +539,7 @@ export function AppShell({
 						aria-current={isOn(page, pathname) ? "page" : undefined}
 						className={cn(
 							PHONE_ITEM,
-							isOn(page, pathname) ? "font-semibold text-accent" : "text-muted",
+							isOn(page, pathname) ? "text-accent font-semibold" : "text-muted",
 						)}
 					>
 						<page.icon aria-hidden="true" className="size-5" />
@@ -549,7 +549,7 @@ export function AppShell({
 				<button
 					type="button"
 					onClick={() => setDrawerOpen(true)}
-					className={cn(PHONE_ITEM, "cursor-pointer text-muted")}
+					className={cn(PHONE_ITEM, "text-muted cursor-pointer")}
 				>
 					<Menu aria-hidden="true" className="size-5" />
 					Menu

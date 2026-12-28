@@ -101,10 +101,10 @@ function PersonPage() {
 	const person = query.data;
 	return (
 		<PageFrame bare>
-			<div className="mx-auto flex w-full max-w-[84rem] animate-fade-in flex-col gap-page">
+			<div className="animate-fade-in gap-page mx-auto flex w-full max-w-[84rem] flex-col">
 				<PersonHero person={person} />
-				<div className="grid items-start gap-page xl:grid-cols-[minmax(0,1fr)_22rem]">
-					<div className="flex min-w-0 flex-col gap-page">
+				<div className="gap-page grid items-start xl:grid-cols-[minmax(0,1fr)_22rem]">
+					<div className="gap-page flex min-w-0 flex-col">
 						<BioCard person={person} />
 						<LifeCard person={person} />
 						{person.photos.length + person.records.length > 0 ? (
@@ -112,13 +112,13 @@ function PersonPage() {
 						) : null}
 						<EventsCard person={person} />
 					</div>
-					<aside className="flex min-w-0 flex-col gap-page">
+					<aside className="gap-page flex min-w-0 flex-col">
 						<FamilyCard person={person} />
 						<GraveCard person={person} />
 					</aside>
 				</div>
 				<section className="flex flex-col gap-2 pt-4">
-					<h2 className="m-0 mb-1 font-display font-semibold text-xl">
+					<h2 className="font-display m-0 mb-1 text-xl font-semibold">
 						Behind this page
 					</h2>
 					<HowSureCard person={person} />
@@ -179,7 +179,7 @@ function PersonHero({ person }: { person: PersonDetail }) {
 					/>
 				)}
 				<div className="flex min-w-0 flex-1 flex-col gap-2.5">
-					<h1 className="m-0 flex flex-wrap items-center gap-x-4 gap-y-1 text-balance font-display font-medium text-4xl leading-[1.05] tracking-[-0.01em] [overflow-wrap:anywhere] sm:text-5xl">
+					<h1 className="font-display m-0 flex flex-wrap items-center gap-x-4 gap-y-1 text-4xl leading-[1.05] font-medium tracking-[-0.01em] text-balance [overflow-wrap:anywhere] sm:text-5xl">
 						{person.name}
 						{person.markers.endFlag ? (
 							<EndFlag
@@ -189,7 +189,7 @@ function PersonHero({ person }: { person: PersonDetail }) {
 						) : null}
 					</h1>
 					{person.otherNames.length > 0 ? (
-						<p className="m-0 text-muted">
+						<p className="text-muted m-0">
 							Also recorded as {person.otherNames.join(", ")}
 						</p>
 					) : null}
@@ -213,7 +213,7 @@ function PersonHero({ person }: { person: PersonDetail }) {
 								type="button"
 								onClick={openHowSure}
 								title={PROOF_MEANING[level]}
-								className="inline-flex h-9 pointer-coarse:h-11 cursor-pointer items-center gap-2 rounded-lg border border-rule-strong bg-surface px-3 font-medium text-sm hover:border-accent"
+								className="border-rule-strong bg-surface hover:border-accent inline-flex h-9 cursor-pointer items-center gap-2 rounded-lg border px-3 text-sm font-medium pointer-coarse:h-11"
 							>
 								<span
 									aria-hidden="true"
@@ -221,7 +221,7 @@ function PersonHero({ person }: { person: PersonDetail }) {
 									style={{ background: proofFill(level) }}
 								/>
 								{level} ancestor
-								<span className="font-normal text-accent">Why?</span>
+								<span className="text-accent font-normal">Why?</span>
 							</button>
 						) : null}
 						{person.line ? (
@@ -255,15 +255,15 @@ function PersonHero({ person }: { person: PersonDetail }) {
 			{person.descent.length > 0 ? (
 				<nav
 					aria-label="Line of descent"
-					className="flex flex-wrap items-center gap-x-1.5 gap-y-1 rounded-xl bg-wash px-4 py-3 text-sm"
+					className="bg-wash flex flex-wrap items-center gap-x-1.5 gap-y-1 rounded-xl px-4 py-3 text-sm"
 				>
-					<span className="mr-1 text-muted">Down to us</span>
+					<span className="text-muted mr-1">Down to us</span>
 					<span className="font-semibold">{person.shortName}</span>
 					{[...person.descent].reverse().map((link) => (
 						<span key={link.key} className="flex items-center gap-1.5">
 							<ChevronRight
 								aria-hidden="true"
-								className="size-3.5 text-muted"
+								className="text-muted size-3.5"
 							/>
 							<PersonName link={link} />
 						</span>
@@ -304,7 +304,7 @@ function Section({
 }
 
 function Muted({ children }: { children: ReactNode }) {
-	return <p className="m-0 text-muted text-sm">{children}</p>;
+	return <p className="text-muted m-0 text-sm">{children}</p>;
 }
 
 /** A folded section below the page's main cards. */
@@ -322,21 +322,21 @@ function Fold({
 	return (
 		<details
 			id={id}
-			className="group scroll-mt-4 rounded-xl border border-rule bg-surface shadow-raise open:pb-page"
+			className="group border-rule bg-surface shadow-raise open:pb-page scroll-mt-4 rounded-xl border"
 		>
-			<summary className="flex cursor-pointer list-none items-center gap-3 rounded-xl px-page py-3.5 hover:bg-wash [&::-webkit-details-marker]:hidden">
+			<summary className="px-page hover:bg-wash flex cursor-pointer list-none items-center gap-3 rounded-xl py-3.5 [&::-webkit-details-marker]:hidden">
 				<ChevronRight
 					aria-hidden="true"
-					className="size-4 shrink-0 text-muted transition-transform group-open:rotate-90"
+					className="text-muted size-4 shrink-0 transition-transform group-open:rotate-90"
 				/>
-				<span className="font-display font-semibold text-ink text-lg">
+				<span className="font-display text-ink text-lg font-semibold">
 					{title}
 				</span>
-				<span className="ml-auto min-w-0 truncate text-muted text-sm">
+				<span className="text-muted ml-auto min-w-0 truncate text-sm">
 					{summary}
 				</span>
 			</summary>
-			<div className="flex flex-col gap-4 px-page pt-1">{children}</div>
+			<div className="px-page flex flex-col gap-4 pt-1">{children}</div>
 		</details>
 	);
 }
@@ -415,7 +415,7 @@ function EventsCard({ person }: { person: PersonDetail }) {
 							<li
 								// biome-ignore lint/suspicious/noArrayIndexKey: events have no stable id here
 								key={index}
-								className="grid grid-cols-[6.5rem_minmax(0,1fr)] gap-3 border-rule border-t pt-3 first:border-t-0 first:pt-0"
+								className="border-rule grid grid-cols-[6.5rem_minmax(0,1fr)] gap-3 border-t pt-3 first:border-t-0 first:pt-0"
 							>
 								<span className="text-muted text-sm tabular-nums">
 									{event.date || "—"}
@@ -428,7 +428,7 @@ function EventsCard({ person }: { person: PersonDetail }) {
 												className={cn("size-4 shrink-0", look?.tone)}
 											/>
 										) : event.type === "Burial" ? (
-											<GraveIcon className="size-4 shrink-0 text-grave" />
+											<GraveIcon className="text-grave size-4 shrink-0" />
 										) : null}
 										<span>
 											{event.type}
@@ -436,7 +436,7 @@ function EventsCard({ person }: { person: PersonDetail }) {
 												<span className="font-normal"> · {event.spouse}</span>
 											) : null}
 											{event.sourceNumbers.length > 0 ? (
-												<sup className="ml-0.5 font-normal text-muted">
+												<sup className="text-muted ml-0.5 font-normal">
 													{event.sourceNumbers.join(",")}
 												</sup>
 											) : null}
@@ -446,7 +446,7 @@ function EventsCard({ person }: { person: PersonDetail }) {
 										<span className="block text-sm">{event.place}</span>
 									) : null}
 									{event.description ? (
-										<span className="block text-muted text-sm">
+										<span className="text-muted block text-sm">
 											{event.description}
 										</span>
 									) : null}
@@ -490,7 +490,7 @@ function GraveCard({ person }: { person: PersonDetail }) {
 	return (
 		<Section title="Grave">
 			<div className="flex items-start gap-3">
-				<span className="mt-0.5 flex size-8 shrink-0 items-center justify-center rounded-full bg-grave text-surface">
+				<span className="bg-grave text-surface mt-0.5 flex size-8 shrink-0 items-center justify-center rounded-full">
 					<GraveIcon className="size-4" />
 				</span>
 				<div className="min-w-0 [overflow-wrap:anywhere]">
@@ -543,7 +543,7 @@ function PeopleList({ people }: { people: PersonLink[] }) {
 					{link.direct ? (
 						<span
 							title="Direct ancestor"
-							className="size-1.5 shrink-0 translate-y-[-1px] rounded-full bg-accent"
+							className="bg-accent size-1.5 shrink-0 translate-y-[-1px] rounded-full"
 						>
 							<span className="sr-only">Direct ancestor:</span>
 						</span>
@@ -563,7 +563,7 @@ function PeopleList({ people }: { people: PersonLink[] }) {
 }
 
 function FamilyHeading({ children }: { children: ReactNode }) {
-	return <h3 className="m-0 font-semibold text-muted text-sm">{children}</h3>;
+	return <h3 className="text-muted m-0 text-sm font-semibold">{children}</h3>;
 }
 
 function FamilyCard({ person }: { person: PersonDetail }) {
@@ -581,7 +581,7 @@ function FamilyCard({ person }: { person: PersonDetail }) {
 				<div
 					// biome-ignore lint/suspicious/noArrayIndexKey: families keep their tree order
 					key={index}
-					className="flex flex-col gap-1 border-rule border-t pt-3"
+					className="border-rule flex flex-col gap-1 border-t pt-3"
 				>
 					<FamilyHeading>
 						{person.families.length > 1 ? `Spouse ${index + 1}` : "Spouse"}
@@ -595,7 +595,7 @@ function FamilyCard({ person }: { person: PersonDetail }) {
 						<span className="flex items-start gap-1.5">
 							<Heart
 								aria-hidden="true"
-								className="mt-0.5 size-3.5 shrink-0 text-review"
+								className="text-review mt-0.5 size-3.5 shrink-0"
 							/>
 							<span>
 								{family.marriage ? (
@@ -609,7 +609,7 @@ function FamilyCard({ person }: { person: PersonDetail }) {
 							<span className="flex items-start gap-1.5">
 								<HeartCrack
 									aria-hidden="true"
-									className="mt-0.5 size-3.5 shrink-0 text-muted"
+									className="text-muted mt-0.5 size-3.5 shrink-0"
 								/>
 								<span>Divorced {family.divorce}</span>
 							</span>
@@ -640,7 +640,7 @@ function EnslavedSection({ person }: { person: PersonDetail }) {
 	const records = person.markers.enslaver;
 	if (records.length === 0) return null;
 	return (
-		<div className="flex flex-col gap-1 border-rule border-t pt-3">
+		<div className="border-rule flex flex-col gap-1 border-t pt-3">
 			<FamilyHeading>
 				<span className="flex items-center gap-1.5">
 					<MarkPin kind="enslaver" />
@@ -676,7 +676,7 @@ function EnslavedSection({ person }: { person: PersonDetail }) {
 function BioCard({ person }: { person: PersonDetail }) {
 	return (
 		<Section title="Their story">
-			<div className="flex max-w-[68ch] flex-col gap-4 font-display text-lg leading-relaxed">
+			<div className="font-display flex max-w-[68ch] flex-col gap-4 text-lg leading-relaxed">
 				{person.bio.map((paragraph) => (
 					<p key={paragraph} className="m-0">
 						{paragraph}
@@ -723,7 +723,7 @@ function GradeTile({ grade }: { grade: Grade }) {
 			<p className="m-0 text-xs opacity-80">
 				{PROOF_QUESTION_LABEL[grade.question]}
 			</p>
-			<p className="m-0 font-display font-semibold text-lg leading-tight">
+			<p className="font-display m-0 text-lg leading-tight font-semibold">
 				{level ?? "Not graded"}
 			</p>
 			<p className="m-0 text-sm opacity-90">{GRADE_HINT[grade.question]}</p>
@@ -761,7 +761,7 @@ function HowSureCard({ person }: { person: PersonDetail }) {
 			title="How sure we are"
 			summary={howSureSummary(person)}
 		>
-			<Link to="/proof" className="w-fit text-accent text-sm">
+			<Link to="/proof" className="text-accent w-fit text-sm">
 				What the levels mean
 			</Link>
 
@@ -786,7 +786,7 @@ function HowSureCard({ person }: { person: PersonDetail }) {
 								<li key={source.number} className="[overflow-wrap:anywhere]">
 									<span className="text-muted">[{source.number}]</span>{" "}
 									{source.page || source.title}{" "}
-									<span className="whitespace-nowrap rounded-full border border-rule px-1.5 text-muted text-xs">
+									<span className="border-rule text-muted rounded-full border px-1.5 text-xs whitespace-nowrap">
 										{confidenceLabel(source.confidence)}
 									</span>{" "}
 									<ScanLinks
@@ -804,7 +804,7 @@ function HowSureCard({ person }: { person: PersonDetail }) {
 
 			{research.proofs.map((proof) => (
 				<SubSection key={proof.slug} title="What the written proof found">
-					<p className="m-0 font-medium text-sm">
+					<p className="m-0 text-sm font-medium">
 						<Link
 							to="/proofs/$slug"
 							params={{ slug: proof.slug }}
@@ -890,7 +890,7 @@ function ResearchCard({ person }: { person: PersonDetail }) {
 				: "Not written yet";
 	return (
 		<Fold title="Research" summary={STATUS_LABEL[status.kind]}>
-			<p className="m-0 text-sm [&_a]:text-accent">{meaning[status.kind]}</p>
+			<p className="[&_a]:text-accent m-0 text-sm">{meaning[status.kind]}</p>
 			<dl className="m-0 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1.5 text-sm">
 				{status.kind !== "collateral" ? (
 					<>
@@ -951,7 +951,7 @@ function ResearchCard({ person }: { person: PersonDetail }) {
 										aria-hidden="true"
 										className={`mt-0.5 size-4 shrink-0 ${className}`}
 									/>
-									<span className="min-w-0 [&_a]:text-accent">
+									<span className="[&_a]:text-accent min-w-0">
 										<span className={`font-medium ${className}`}>{label}:</span>{" "}
 										<InlineNodes nodes={item.text} />
 									</span>
@@ -964,7 +964,7 @@ function ResearchCard({ person }: { person: PersonDetail }) {
 
 			{research.log.length > 0 ? (
 				<details className="group border-rule border-t pt-3">
-					<summary className="cursor-pointer font-semibold text-muted text-sm">
+					<summary className="text-muted cursor-pointer text-sm font-semibold">
 						Research log ({research.log.length}{" "}
 						{research.log.length === 1 ? "note" : "notes"})
 					</summary>
@@ -973,7 +973,7 @@ function ResearchCard({ person }: { person: PersonDetail }) {
 							<li
 								// biome-ignore lint/suspicious/noArrayIndexKey: notes keep their order
 								key={index}
-								className="flex flex-col gap-0.5 text-sm [overflow-wrap:anywhere] [&_a]:text-accent"
+								className="[&_a]:text-accent flex flex-col gap-0.5 text-sm [overflow-wrap:anywhere]"
 							>
 								<span className="text-muted text-xs">
 									{[entry.date, entry.kind, entry.context]
@@ -1000,8 +1000,8 @@ function SubSection({
 	children: ReactNode;
 }) {
 	return (
-		<div className="flex flex-col gap-2 border-rule border-t pt-3">
-			<h3 className="m-0 flex items-center gap-1.5 font-semibold text-muted text-sm">
+		<div className="border-rule flex flex-col gap-2 border-t pt-3">
+			<h3 className="text-muted m-0 flex items-center gap-1.5 text-sm font-semibold">
 				{title === "What the written proof found" ? (
 					<Scale aria-hidden="true" className="size-3.5" />
 				) : null}
@@ -1019,7 +1019,7 @@ function NotesFold({ person }: { person: PersonDetail }) {
 				<p
 					// biome-ignore lint/suspicious/noArrayIndexKey: notes keep their tree order
 					key={index}
-					className="m-0 whitespace-pre-line text-sm [overflow-wrap:anywhere]"
+					className="m-0 text-sm [overflow-wrap:anywhere] whitespace-pre-line"
 				>
 					{note.text}
 				</p>
@@ -1074,7 +1074,7 @@ function ScanLinks({
 			to="/documents/$objectId"
 			params={{ objectId: id }}
 			search={{ person: personKey }}
-			className="mr-3 inline-flex items-center gap-1 text-accent"
+			className="text-accent mr-3 inline-flex items-center gap-1"
 		>
 			<FileImage aria-hidden="true" className="size-3.5" />
 			{documents.length > 1 ? `See scan ${index + 1}` : "See the scan"}
@@ -1092,11 +1092,11 @@ function SourcesFold({ person }: { person: PersonDetail }) {
 					{person.sources.map((source) => (
 						<li key={source.number} className="[overflow-wrap:anywhere]">
 							{source.title}
-							<span className="ml-1.5 whitespace-nowrap rounded-full border border-rule px-1.5 text-muted text-xs">
+							<span className="border-rule text-muted ml-1.5 rounded-full border px-1.5 text-xs whitespace-nowrap">
 								{confidenceLabel(source.confidence)}
 							</span>
 							{source.page ? (
-								<span className="block text-muted">{source.page}</span>
+								<span className="text-muted block">{source.page}</span>
 							) : null}
 							<ScanLinks documents={source.documents} personKey={person.key} />
 						</li>
@@ -1114,7 +1114,7 @@ function PersonShell() {
 				role="status"
 				aria-busy="true"
 				aria-label="Loading"
-				className="mx-auto flex w-full max-w-[84rem] flex-col gap-page"
+				className="gap-page mx-auto flex w-full max-w-[84rem] flex-col"
 			>
 				<ShellBar className="h-5 w-40" />
 				<div className="flex flex-col gap-x-8 gap-y-5 pb-4 sm:flex-row">
@@ -1126,7 +1126,7 @@ function PersonShell() {
 						<ShellBar className="h-9 w-96 max-w-full" />
 					</div>
 				</div>
-				<div className="grid items-start gap-page xl:grid-cols-[minmax(0,1fr)_22rem]">
+				<div className="gap-page grid items-start xl:grid-cols-[minmax(0,1fr)_22rem]">
 					{[0, 1].map((column) => (
 						<Card key={column} className="flex flex-col gap-3">
 							<ShellBar className="h-6 w-40" />

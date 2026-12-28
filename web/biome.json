@@ -1,5 +1,5 @@
 {
-	"$schema": "https://biomejs.dev/schemas/2.5.15/schema.json",
+	"$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
 	"vcs": { "enabled": false, "clientKind": "git", "useIgnoreFile": false },
 	"files": {
 		"ignoreUnknown": false,
@@ -19,7 +19,7 @@
 		"enabled": true,
 		"rules": {
 			"preset": "recommended",
-			"nursery": { "useSortedClasses": "error" },
+			"nursery": { "useTailwindSortedClasses": "error" },
 			"suspicious": { "noDeprecatedImports": "error" }
 		}
 	},

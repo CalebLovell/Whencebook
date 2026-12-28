@@ -92,7 +92,7 @@ export function ImageStage({ src, alt }: { src: string; alt: string }) {
 	};
 
 	return (
-		<div className="relative size-full overflow-hidden bg-wash">
+		<div className="bg-wash relative size-full overflow-hidden">
 			<div
 				ref={stage}
 				className={cn(
@@ -103,7 +103,7 @@ export function ImageStage({ src, alt }: { src: string; alt: string }) {
 				)}
 			>
 				{status === "failed" ? (
-					<div className="flex size-full flex-col items-center justify-center gap-2 text-muted text-sm">
+					<div className="text-muted flex size-full flex-col items-center justify-center gap-2 text-sm">
 						<ImageOff aria-hidden="true" className="size-6" />
 						The image didn't load.
 					</div>
@@ -116,7 +116,7 @@ export function ImageStage({ src, alt }: { src: string; alt: string }) {
 						onLoad={() => setStatus("ready")}
 						onError={() => setStatus("failed")}
 						className={cn(
-							"size-full origin-top-left select-none object-contain transition-opacity",
+							"size-full origin-top-left object-contain transition-opacity select-none",
 							status === "loading" && "opacity-0",
 						)}
 						style={{
@@ -129,10 +129,10 @@ export function ImageStage({ src, alt }: { src: string; alt: string }) {
 				<div
 					role="status"
 					aria-label="Loading the image"
-					className="pointer-events-none absolute inset-0 animate-pulse bg-wash"
+					className="bg-wash pointer-events-none absolute inset-0 animate-pulse"
 				/>
 			) : null}
-			<div className="absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-0.5 rounded-lg border border-rule bg-surface p-1 shadow-md">
+			<div className="border-rule bg-surface absolute bottom-3 left-1/2 flex -translate-x-1/2 gap-0.5 rounded-lg border p-1 shadow-md">
 				<IconButton
 					label="Zoom out"
 					icon={ZoomOut}

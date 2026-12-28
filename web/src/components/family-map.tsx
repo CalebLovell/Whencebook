@@ -276,7 +276,7 @@ function Route({
 				strokeDasharray={dashed ? DASH : undefined}
 				vectorEffect="non-scaling-stroke"
 				className={cn(
-					"transition-[opacity,stroke-width] group-hover/route:opacity-100 group-focus-visible/route:opacity-100 group-hover/route:[stroke-width:4px] group-focus-visible/route:[stroke-width:4px]",
+					"transition-[opacity,stroke-width] group-hover/route:[stroke-width:4px] group-hover/route:opacity-100 group-focus-visible/route:[stroke-width:4px] group-focus-visible/route:opacity-100",
 					faint ? "opacity-45" : "opacity-85",
 				)}
 			/>
@@ -782,7 +782,7 @@ function LivedMarks({
 						stroke={series.colorOf(top.line)}
 						strokeWidth={1}
 						vectorEffect="non-scaling-stroke"
-						className="cursor-pointer transition-[fill-opacity] hover:fill-opacity-80"
+						className="hover:fill-opacity-80 cursor-pointer transition-[fill-opacity]"
 						{...pressable(
 							label,
 							() => ({
@@ -832,7 +832,7 @@ function MapButton({
 			aria-label={label}
 			title={label}
 			onClick={onClick}
-			className="flex size-9 cursor-pointer items-center justify-center bg-surface text-ink hover:bg-wash"
+			className="bg-surface text-ink hover:bg-wash flex size-9 cursor-pointer items-center justify-center"
 		>
 			{children}
 		</button>
@@ -849,7 +849,7 @@ function Overlay({
 	return (
 		<div
 			className={cn(
-				"absolute rounded-xl border border-rule bg-surface shadow-float",
+				"border-rule bg-surface shadow-float absolute rounded-xl border",
 				className,
 			)}
 		>
@@ -909,7 +909,7 @@ function YearControl({
 						setYear(range.from);
 					setPlaying(!playing);
 				}}
-				className="flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-full bg-accent text-surface"
+				className="bg-accent text-surface flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-full"
 			>
 				{playing ? (
 					<Pause className="size-4" aria-hidden="true" />
@@ -930,7 +930,7 @@ function YearControl({
 				}}
 				className="min-w-0 flex-1 accent-[var(--accent)]"
 			/>
-			<span className="w-28 shrink-0 text-right font-display text-sm tabular-nums">
+			<span className="font-display w-28 shrink-0 text-right text-sm tabular-nums">
 				{year === null
 					? "All years"
 					: view === "crossings"
@@ -944,7 +944,7 @@ function YearControl({
 						setPlaying(false);
 						setYear(null);
 					}}
-					className="shrink-0 text-muted text-xs underline hover:text-ink"
+					className="text-muted hover:text-ink shrink-0 text-xs underline"
 				>
 					All
 				</button>
@@ -970,20 +970,20 @@ function DetailPanel({
 				player ? "max-h-[calc(100%-6rem)]" : "max-h-[calc(100%-24px)]",
 			)}
 		>
-			<div className="flex items-start gap-2 border-rule border-b p-3">
+			<div className="border-rule flex items-start gap-2 border-b p-3">
 				<div className="min-w-0 flex-1">
-					<h2 className="m-0 font-display text-base leading-snug [overflow-wrap:anywhere]">
+					<h2 className="font-display m-0 text-base leading-snug [overflow-wrap:anywhere]">
 						{detail.title}
 					</h2>
 					{detail.subtitle ? (
-						<p className="m-0 mt-0.5 text-muted text-xs">{detail.subtitle}</p>
+						<p className="text-muted m-0 mt-0.5 text-xs">{detail.subtitle}</p>
 					) : null}
 				</div>
 				<button
 					type="button"
 					aria-label="Close"
 					onClick={onClose}
-					className="flex size-7 shrink-0 items-center justify-center rounded text-muted hover:bg-wash hover:text-ink"
+					className="text-muted hover:bg-wash hover:text-ink flex size-7 shrink-0 items-center justify-center rounded"
 				>
 					<X className="size-4" aria-hidden="true" />
 				</button>
@@ -999,7 +999,7 @@ function DetailPanel({
 							<Link
 								to="/people/$personKey"
 								params={{ personKey: person.key }}
-								className="font-medium text-ink"
+								className="text-ink font-medium"
 							>
 								{person.name}
 							</Link>
@@ -1007,7 +1007,7 @@ function DetailPanel({
 							<span className="font-medium">{person.name}</span>
 						)}
 						{note ? (
-							<span className="block text-muted text-xs">{note}</span>
+							<span className="text-muted block text-xs">{note}</span>
 						) : null}
 					</li>
 				))}
@@ -1080,7 +1080,7 @@ function Legend({ view, series }: { view: MapView; series: MapSeries }) {
 									? `Show only ${label}`
 									: "Show every line"
 							}
-							className="-mx-1 flex items-center gap-2 rounded px-1 text-ink no-underline hover:bg-wash"
+							className="text-ink hover:bg-wash -mx-1 flex items-center gap-2 rounded px-1 no-underline"
 						>
 							<span
 								aria-hidden="true"
@@ -1096,7 +1096,7 @@ function Legend({ view, series }: { view: MapView; series: MapSeries }) {
 		isPlayed(view) ? "bottom-20" : "bottom-3",
 	);
 	const list = (
-		<ul className="m-0 flex list-none flex-col gap-1 p-0 text-muted text-sm">
+		<ul className="text-muted m-0 flex list-none flex-col gap-1 p-0 text-sm">
 			{colours}
 			{view === "crossings" ? (
 				<>
@@ -1158,11 +1158,11 @@ function Legend({ view, series }: { view: MapView; series: MapSeries }) {
 			<Overlay className={cn(place, "sm:hidden")}>
 				<details className="group/key">
 					<summary className="flex h-11 cursor-pointer list-none items-center gap-2 px-3 text-sm">
-						<BookKey aria-hidden="true" className="size-4 text-muted" />
+						<BookKey aria-hidden="true" className="text-muted size-4" />
 						Key
 						<ChevronUp
 							aria-hidden="true"
-							className="size-4 text-muted group-open/key:rotate-180"
+							className="text-muted size-4 group-open/key:rotate-180"
 						/>
 					</summary>
 					<div className="border-rule border-t px-3 py-2">{list}</div>
@@ -1323,7 +1323,7 @@ export default function FamilyMap({
 	return (
 		<div
 			ref={ref}
-			className="relative size-full overflow-hidden rounded-xl border border-rule bg-[var(--map-water)]"
+			className="border-rule relative size-full overflow-hidden rounded-xl border bg-[var(--map-water)]"
 		>
 			<svg
 				ref={svgRef}
@@ -1386,7 +1386,7 @@ export default function FamilyMap({
 				</g>
 			</svg>
 			{base ? null : (
-				<div className="absolute inset-0 animate-pulse bg-wash/60" />
+				<div className="bg-wash/60 absolute inset-0 animate-pulse" />
 			)}
 			<Overlay className="top-3 left-3 flex flex-col overflow-hidden">
 				<MapButton label="Zoom in" onClick={() => zoomBy(1.6)}>
@@ -1418,7 +1418,7 @@ export default function FamilyMap({
 			) : null}
 			{tip ? (
 				<div
-					className="pointer-events-none absolute z-10 max-w-72 rounded bg-ink px-2 py-1 text-surface text-xs shadow-md"
+					className="bg-ink text-surface pointer-events-none absolute z-10 max-w-72 rounded px-2 py-1 text-xs shadow-md"
 					style={{
 						left: Math.min(tip.x + 12, width - 200),
 						top: tip.y + 14,

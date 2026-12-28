@@ -58,7 +58,7 @@ function FoldButton({
 				aria-label={`Hide the ancestors of ${name}`}
 				aria-expanded
 				onClick={onToggle}
-				className="absolute top-1/2 left-full z-10 flex size-5 translate-x-1 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-rule-strong bg-surface text-muted opacity-0 pointer-coarse:opacity-60 transition-opacity hover:border-accent hover:text-accent focus-visible:opacity-100 group-hover/box:opacity-100"
+				className="border-rule-strong bg-surface text-muted hover:border-accent hover:text-accent absolute top-1/2 left-full z-10 flex size-5 translate-x-1 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border opacity-0 transition-opacity group-hover/box:opacity-100 focus-visible:opacity-100 pointer-coarse:opacity-60"
 			>
 				<Minus aria-hidden="true" className="size-3" />
 			</button>
@@ -78,10 +78,10 @@ function FoldButton({
 			title={`Show ${total} more ${total === 1 ? "ancestor" : "ancestors"}${picked ? `, ${picked} of them picked by the filters` : ""}`}
 			onClick={onToggle}
 			className={cn(
-				"absolute top-1/2 left-full z-10 flex h-6 translate-x-1.5 -translate-y-1/2 cursor-pointer items-center gap-0.5 whitespace-nowrap rounded-full pr-2 pl-1.5 text-[12px] tabular-nums transition-colors",
+				"absolute top-1/2 left-full z-10 flex h-6 translate-x-1.5 -translate-y-1/2 cursor-pointer items-center gap-0.5 rounded-full pr-2 pl-1.5 text-[12px] whitespace-nowrap tabular-nums transition-colors",
 				picked === 0
 					? "bg-wash text-muted hover:text-ink"
-					: "bg-accent-soft font-semibold text-accent hover:bg-accent hover:text-surface",
+					: "bg-accent-soft text-accent hover:bg-accent hover:text-surface font-semibold",
 			)}
 		>
 			<Plus aria-hidden="true" className="size-3" />
@@ -115,11 +115,11 @@ function PersonBox({
 			aria-pressed={selected}
 			{...chartHandlers(pointer, { id: String(slot.ahnen), slot, line })}
 			className={cn(
-				"flex size-full cursor-pointer overflow-hidden rounded-lg border bg-surface text-left text-ink shadow-raise transition-[border-color,box-shadow,opacity] hover:border-accent hover:shadow-float",
+				"bg-surface text-ink shadow-raise hover:border-accent hover:shadow-float flex size-full cursor-pointer overflow-hidden rounded-lg border text-left transition-[border-color,box-shadow,opacity]",
 				selected
-					? "border-accent ring-2 ring-accent"
+					? "border-accent ring-accent ring-2"
 					: stands?.(person)
-						? "border-accent ring-1 ring-accent"
+						? "border-accent ring-accent ring-1"
 						: "border-rule-strong",
 				faded(person) &&
 					(onWay
@@ -133,10 +133,10 @@ function PersonBox({
 				style={{ background: paint(slot).fill }}
 			/>
 			<span className="flex min-w-0 flex-1 flex-col justify-center px-2.5">
-				<span className="truncate font-display font-semibold text-[15px] leading-[1.25]">
+				<span className="font-display truncate text-[15px] leading-[1.25] font-semibold">
 					{person.name}
 				</span>
-				<span className="flex min-w-0 items-center gap-1.5 text-[12.5px] text-muted leading-[1.35]">
+				<span className="text-muted flex min-w-0 items-center gap-1.5 text-[12.5px] leading-[1.35]">
 					<span className="min-w-0 truncate">
 						<span className="tabular-nums">
 							{shortYears(person.born, person.died)}
@@ -293,7 +293,7 @@ export function PedigreeShell() {
 						// biome-ignore lint/suspicious/noArrayIndexKey: placeholders have no identity
 						key={`${column}-${row}`}
 						aria-hidden="true"
-						className="absolute block animate-pulse rounded-lg bg-wash"
+						className="bg-wash absolute block animate-pulse rounded-lg"
 						style={boxStyle({
 							x: column * (width + columnGap),
 							y: ((row + 0.5) * tall) / count - height / 2,

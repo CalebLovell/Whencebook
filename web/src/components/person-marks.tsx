@@ -15,6 +15,7 @@ import { cn } from "~/lib/utils.ts";
 type FlagDrawing = () => ReactNode;
 
 const stripes = (direction: "h" | "v", colors: string[]): FlagDrawing =>
+	// biome-ignore lint/correctness/noComponentHookFactories: called once for each flag, when this file loads
 	function Stripes() {
 		const size = (direction === "h" ? 20 : 30) / colors.length;
 		return colors.map((color, index) => (
@@ -30,6 +31,7 @@ const stripes = (direction: "h" | "v", colors: string[]): FlagDrawing =>
 	};
 
 const saltire = (ground: string, cross: string): FlagDrawing =>
+	// biome-ignore lint/correctness/noComponentHookFactories: called once for each flag, when this file loads
 	function Saltire() {
 		return (
 			<>
@@ -267,7 +269,7 @@ export function MarkPin({ kind }: { kind: "war" | "enslaver" }) {
 		<span
 			aria-hidden="true"
 			className={cn(
-				"inline-flex size-4 shrink-0 items-center justify-center rounded-full text-surface",
+				"text-surface inline-flex size-4 shrink-0 items-center justify-center rounded-full",
 				kind === "war" ? "bg-war" : "bg-enslaver",
 			)}
 		>
@@ -326,7 +328,7 @@ export function MarkFacts({
 			icon: first ? (
 				<ReligionSymbol religion={first} className="size-[18px] shrink-0" />
 			) : (
-				<Church aria-hidden="true" className="size-4 shrink-0 text-muted" />
+				<Church aria-hidden="true" className="text-muted size-4 shrink-0" />
 			),
 			text: faith,
 		});
@@ -348,7 +350,7 @@ export function MarkFacts({
 	if (markers.grave === "found" && !compact) {
 		facts.push({
 			key: "grave",
-			icon: <GraveIcon className="size-4 shrink-0 text-grave" />,
+			icon: <GraveIcon className="text-grave size-4 shrink-0" />,
 			text: markers.graveDetail,
 		});
 	}

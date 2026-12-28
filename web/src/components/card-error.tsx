@@ -17,9 +17,9 @@ export function CardError({
 	return (
 		<div
 			role="alert"
-			className="flex flex-col items-center justify-center gap-3 py-10 text-center text-muted"
+			className="text-muted flex flex-col items-center justify-center gap-3 py-10 text-center"
 		>
-			<TriangleAlert aria-hidden="true" className="size-6 text-review" />
+			<TriangleAlert aria-hidden="true" className="text-review size-6" />
 			<p className="m-0">{message}</p>
 			<Button icon={RotateCw} onClick={handleRetry}>
 				Try again

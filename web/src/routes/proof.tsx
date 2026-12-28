@@ -52,9 +52,9 @@ function ProofPage() {
 					</EmptyState>
 				</Card>
 			) : (
-				<div className="flex animate-fade-in flex-col gap-page">
+				<div className="animate-fade-in gap-page flex flex-col">
 					<Levels summary={query.data.byLine} />
-					<div className="grid items-start gap-page xl:grid-cols-2">
+					<div className="gap-page grid items-start xl:grid-cols-2">
 						<GenerationCard summary={query.data.byGeneration} />
 						<LinesCard summary={query.data.byLine} />
 					</div>
@@ -70,7 +70,7 @@ function Levels({ summary }: { summary: ProofSummary["byLine"] }) {
 	const all = sumOf(summary.map(({ counts }) => counts));
 	return (
 		<section className="flex flex-col gap-4">
-			<p className="m-0 font-display text-2xl leading-snug">
+			<p className="font-display m-0 text-2xl leading-snug">
 				{total(all).toLocaleString("en-US")} direct ancestors,{" "}
 				{Math.round((all.Proven / total(all)) * 100)}% of them proven
 			</p>
@@ -80,14 +80,14 @@ function Levels({ summary }: { summary: ProofSummary["byLine"] }) {
 						<Link
 							to="/people"
 							search={{ proof: level }}
-							className="flex w-full flex-col gap-1 rounded-xl border border-rule bg-surface p-4 text-ink no-underline shadow-raise transition-[border-color,box-shadow] hover:border-accent hover:shadow-float"
+							className="border-rule bg-surface text-ink shadow-raise hover:border-accent hover:shadow-float flex w-full flex-col gap-1 rounded-xl border p-4 no-underline transition-[border-color,box-shadow]"
 						>
 							<span
 								aria-hidden="true"
 								className="mb-2 h-2 w-12 rounded-full"
 								style={{ background: proofFill(level) }}
 							/>
-							<span className="flex items-baseline justify-between gap-2 font-display font-semibold text-xl">
+							<span className="font-display flex items-baseline justify-between gap-2 text-xl font-semibold">
 								{level}
 								<span className="tabular-nums">
 									{all[level].toLocaleString("en-US")}
@@ -106,7 +106,7 @@ function EvidenceCard() {
 	return (
 		<Card className="flex flex-col gap-3">
 			<CardTitle>What counts as evidence</CardTitle>
-			<ul className="m-0 grid list-disc gap-x-10 gap-y-2 pl-5 marker:text-muted lg:grid-cols-2">
+			<ul className="marker:text-muted m-0 grid list-disc gap-x-10 gap-y-2 pl-5 lg:grid-cols-2">
 				<li>
 					Online family trees, ours included, are hints. Many trees agreeing
 					usually means one tree copied many times.
@@ -125,7 +125,7 @@ function EvidenceCard() {
 					nothing has been found yet.
 				</li>
 			</ul>
-			<p className="m-0 max-w-[80ch] text-muted">
+			<p className="text-muted m-0 max-w-[80ch]">
 				Each source on a person's page is labelled by kind, from strongest:{" "}
 				{[...CONFIDENCE_LABELS]
 					.reverse()
@@ -152,7 +152,7 @@ function GenerationCard({
 	return (
 		<Card className="flex flex-col gap-3">
 			<CardTitle>Where the evidence thins out</CardTitle>
-			<p className="m-0 text-muted">
+			<p className="text-muted m-0">
 				One row for each generation going back. Select part of a bar to see who
 				it is.
 			</p>
@@ -179,7 +179,7 @@ function LinesCard({ summary }: { summary: ProofSummary["byLine"] }) {
 			<CardTitle>Line by line</CardTitle>
 			{families.map((family) => (
 				<section key={family} className="flex flex-col gap-1.5">
-					<h3 className="m-0 font-semibold text-muted text-sm">
+					<h3 className="text-muted m-0 text-sm font-semibold">
 						{structure.families.find((f) => f.id === family)?.name ?? family}{" "}
 						family
 					</h3>
@@ -236,7 +236,7 @@ function ProofRow({
 	return (
 		<li className="grid grid-cols-[7rem_minmax(0,1fr)_2.25rem] items-center gap-3 text-sm sm:grid-cols-[9rem_minmax(0,1fr)_2.25rem]">
 			<span>{label}</span>
-			<span className="flex h-7 pointer-coarse:h-9 gap-0.5">
+			<span className="flex h-7 gap-0.5 pointer-coarse:h-9">
 				{COLUMNS.filter((column) => counts[column] > 0).map((column) => {
 					const level = column === "notGraded" ? null : column;
 					const name = `${columnLabel(column)}: ${counts[column]} of ${sum}`;
@@ -269,7 +269,7 @@ function ProofRow({
 					);
 				})}
 			</span>
-			<span className="text-right text-muted tabular-nums">{sum}</span>
+			<span className="text-muted text-right tabular-nums">{sum}</span>
 		</li>
 	);
 }
@@ -280,7 +280,7 @@ function ProofShell() {
 			role="status"
 			aria-busy="true"
 			aria-label="Loading"
-			className="flex flex-col gap-page"
+			className="gap-page flex flex-col"
 		>
 			<ShellBar className="h-8 w-96 max-w-full" />
 			<div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
@@ -288,7 +288,7 @@ function ProofShell() {
 					<ShellBar key={level} className="h-36 rounded-xl" />
 				))}
 			</div>
-			<div className="grid gap-page xl:grid-cols-2">
+			<div className="gap-page grid xl:grid-cols-2">
 				<ShellBar className="h-96 rounded-xl" />
 				<ShellBar className="h-96 rounded-xl" />
 			</div>

@@ -87,13 +87,13 @@ export function WrittenDoc({
 	);
 	return (
 		<PageFrame bare>
-			<article className="mx-auto flex w-full max-w-[72ch] animate-fade-in flex-col gap-6">
+			<article className="animate-fade-in mx-auto flex w-full max-w-[72ch] flex-col gap-6">
 				{crumbs}
 				<header className="flex flex-col gap-4">
-					<h1 className="m-0 text-pretty font-display font-medium text-3xl leading-tight tracking-[-0.01em] [overflow-wrap:anywhere] sm:text-4xl">
+					<h1 className="font-display m-0 text-3xl leading-tight font-medium tracking-[-0.01em] text-pretty [overflow-wrap:anywhere] sm:text-4xl">
 						{doc.title}
 					</h1>
-					<p className="m-0 text-muted">{about}</p>
+					<p className="text-muted m-0">{about}</p>
 					{doc.people.length > 0 ? (
 						<p className="m-0">
 							<span className="text-muted">{peopleLabel} </span>
@@ -114,7 +114,7 @@ export function WrittenDoc({
 					{sections.length > 2 ? (
 						<nav
 							aria-label="Sections"
-							className="flex flex-wrap gap-x-5 gap-y-1.5 rounded-xl border border-rule bg-surface px-4 py-3 text-sm"
+							className="border-rule bg-surface flex flex-wrap gap-x-5 gap-y-1.5 rounded-xl border px-4 py-3 text-sm"
 						>
 							{sections.map((section) => (
 								<a

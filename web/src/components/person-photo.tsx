@@ -25,11 +25,11 @@ export function PersonPhoto({
 		<span
 			role="img"
 			aria-label={`No photo of ${name}`}
-			className={cn("flex items-center justify-center bg-wash", className)}
+			className={cn("bg-wash flex items-center justify-center", className)}
 		>
 			<UserRound
 				aria-hidden="true"
-				className="size-1/3 text-muted opacity-60"
+				className="text-muted size-1/3 opacity-60"
 			/>
 		</span>
 	);

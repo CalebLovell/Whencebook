@@ -124,7 +124,7 @@ function OverviewSheet() {
 			<div className="sheet">
 				<header className="absolute top-[36px] right-[40px] left-[40px]">
 					<h1
-						className="m-0 font-bold text-[26px] leading-tight"
+						className="m-0 text-[26px] leading-tight font-bold"
 						style={{ fontFamily: "Georgia, serif" }}
 					>
 						{data.parent.person?.name ?? "Our family"}: the lines
@@ -200,7 +200,7 @@ function OverviewSheet() {
 					</Fragment>
 				))}
 
-				<footer className="absolute right-[40px] bottom-[22px] left-[40px] flex items-end justify-between gap-6 border-black border-t pt-[6px]">
+				<footer className="absolute right-[40px] bottom-[22px] left-[40px] flex items-end justify-between gap-6 border-t border-black pt-[6px]">
 					<PrintKey />
 					<span className="shrink-0 text-[10px]">
 						From the family tree as of {data.builtAt}
@@ -236,13 +236,13 @@ function PersonBox({
 			}}
 		>
 			{caption ? (
-				<span className="text-[9.5px] uppercase tracking-wide">{caption}</span>
+				<span className="text-[9.5px] tracking-wide uppercase">{caption}</span>
 			) : null}
 			<span
 				className={
 					person.ancestorProof === "Unproven"
-						? "font-bold text-[14px] italic"
-						: "font-bold text-[14px]"
+						? "text-[14px] font-bold italic"
+						: "text-[14px] font-bold"
 				}
 			>
 				{person.name}
@@ -284,10 +284,10 @@ function LineCard({
 		>
 			<div className="flex flex-wrap items-baseline justify-between gap-x-3">
 				<span className="whitespace-nowrap">
-					<span className="font-bold text-[14px]">{root.name}</span>{" "}
+					<span className="text-[14px] font-bold">{root.name}</span>{" "}
 					<span>{years(root.born, root.died)}</span>
 				</span>
-				<span className="shrink-0 font-bold text-[13.5px]">
+				<span className="shrink-0 text-[13.5px] font-bold">
 					{line.name} line · {charts}
 				</span>
 			</div>

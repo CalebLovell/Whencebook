@@ -19,7 +19,7 @@ export function Tip({
 			{children}
 			<span
 				aria-hidden="true"
-				className="pointer-events-none invisible absolute bottom-full left-1/2 z-50 mb-1.5 -translate-x-1/2 whitespace-nowrap rounded-md bg-ink px-2 py-1 font-normal font-sans text-surface text-xs normal-case tracking-normal opacity-0 shadow-md transition-opacity group-hover/tip:visible group-hover/tip:opacity-100"
+				className="bg-ink text-surface pointer-events-none invisible absolute bottom-full left-1/2 z-50 mb-1.5 -translate-x-1/2 rounded-md px-2 py-1 font-sans text-xs font-normal tracking-normal whitespace-nowrap normal-case opacity-0 shadow-md transition-opacity group-hover/tip:visible group-hover/tip:opacity-100"
 			>
 				{text}
 			</span>

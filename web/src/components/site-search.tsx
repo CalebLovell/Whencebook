@@ -145,7 +145,7 @@ export function SiteSearch({
 			<div className="relative">
 				<Search
 					aria-hidden="true"
-					className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted"
+					className="text-muted pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2"
 				/>
 				<input
 					ref={inputRef}
@@ -166,7 +166,7 @@ export function SiteSearch({
 						setWanted(true);
 					}}
 					onKeyDown={onKeyDown}
-					className="h-9 w-full rounded-full border border-rule-strong bg-paper pr-8 pl-9 text-ink text-sm placeholder:text-muted focus:border-rule-strong focus:outline-none [&::-webkit-search-cancel-button]:hidden"
+					className="border-rule-strong bg-paper text-ink placeholder:text-muted focus:border-rule-strong h-9 w-full rounded-full border pr-8 pl-9 text-sm focus:outline-none [&::-webkit-search-cancel-button]:hidden"
 				/>
 				{text ? (
 					<button
@@ -176,12 +176,12 @@ export function SiteSearch({
 							setText("");
 							inputRef.current?.focus();
 						}}
-						className="absolute top-1/2 right-1 inline-flex size-6 -translate-y-1/2 cursor-pointer items-center justify-center rounded text-muted hover:bg-wash hover:text-ink"
+						className="text-muted hover:bg-wash hover:text-ink absolute top-1/2 right-1 inline-flex size-6 -translate-y-1/2 cursor-pointer items-center justify-center rounded"
 					>
 						<X aria-hidden="true" className="size-3.5" />
 					</button>
 				) : (
-					<kbd className="pointer-events-none absolute top-1/2 right-2 -translate-y-1/2 rounded border border-rule px-1 font-sans text-[0.65rem] text-muted">
+					<kbd className="border-rule text-muted pointer-events-none absolute top-1/2 right-2 -translate-y-1/2 rounded border px-1 font-sans text-[0.65rem]">
 						/
 					</kbd>
 				)}
@@ -194,13 +194,13 @@ export function SiteSearch({
 					className="flex flex-col gap-0.5"
 				>
 					{index.isPending ? (
-						<p className="m-0 px-2 py-1 text-muted text-xs">Loading…</p>
+						<p className="text-muted m-0 px-2 py-1 text-xs">Loading…</p>
 					) : index.isError ? (
-						<p className="m-0 px-2 py-1 text-muted text-xs">
+						<p className="text-muted m-0 px-2 py-1 text-xs">
 							Couldn't load the people.
 						</p>
 					) : results.length === 0 ? (
-						<p className="m-0 px-2 py-1 text-muted text-xs">
+						<p className="text-muted m-0 px-2 py-1 text-xs">
 							No one by that name.
 						</p>
 					) : (
@@ -221,8 +221,8 @@ export function SiteSearch({
 									position === active ? "bg-wash" : "",
 								)}
 							>
-								<span className="truncate text-ink text-sm">{entry.name}</span>
-								<span className="truncate text-muted text-xs">
+								<span className="text-ink truncate text-sm">{entry.name}</span>
+								<span className="text-muted truncate text-xs">
 									{[
 										entry.lifespan,
 										entry.line ? `${lineName(structure, entry.line)} line` : "",

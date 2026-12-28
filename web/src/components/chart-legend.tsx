@@ -31,7 +31,7 @@ function Entry({ sign, children }: { sign: ReactNode; children: ReactNode }) {
 function Part({ title, children }: { title: string; children: ReactNode }) {
 	return (
 		<section className="flex flex-col gap-2">
-			<h2 className="m-0 font-display font-semibold text-base">{title}</h2>
+			<h2 className="font-display m-0 text-base font-semibold">{title}</h2>
 			<ul className="m-0 flex list-none flex-col gap-1.5 p-0">{children}</ul>
 		</section>
 	);
@@ -59,7 +59,7 @@ export function ChartKey({ byCountry }: { byCountry: boolean }) {
 					))}
 					<Entry
 						sign={
-							<span className="size-4 rounded border border-rule-strong border-dashed" />
+							<span className="border-rule-strong size-4 rounded border border-dashed" />
 						}
 					>
 						<strong>Not found yet.</strong>{" "}

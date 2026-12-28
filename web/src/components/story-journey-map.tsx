@@ -167,7 +167,7 @@ export function StoryJourneyMap({ stops }: { stops: Stop[] }) {
 							textAnchor="middle"
 							dy="0.35em"
 							fill="var(--surface)"
-							className="font-sans font-semibold text-[9px]"
+							className="font-sans text-[9px] font-semibold"
 						>
 							{index + 1}
 						</text>

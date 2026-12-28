@@ -23,7 +23,7 @@ export function InlineNodes({ nodes }: { nodes: Inline[] }) {
 				return (
 					<code
 						key={key}
-						className="rounded bg-wash px-1 py-0.5 font-mono text-[0.85em]"
+						className="bg-wash rounded px-1 py-0.5 font-mono text-[0.85em]"
 					>
 						{node.text}
 					</code>
@@ -68,8 +68,8 @@ export function StoryProse({
 		<div
 			className={
 				compact
-					? "max-w-[80ch] text-ink text-sm leading-relaxed [overflow-wrap:anywhere] [&>*:first-child]:mt-0 [&>*:last-child]:mb-0 [&>*]:my-2 [&_a]:text-accent [&_a]:underline [&_a]:decoration-rule-strong [&_a]:underline-offset-2"
-					: "mx-auto max-w-[68ch] font-display text-[1.075rem] text-ink leading-relaxed [overflow-wrap:anywhere] [&_a]:text-accent [&_a]:underline [&_a]:decoration-rule-strong [&_a]:underline-offset-2"
+					? "text-ink [&_a]:text-accent [&_a]:decoration-rule-strong max-w-[80ch] text-sm leading-relaxed [overflow-wrap:anywhere] [&_a]:underline [&_a]:underline-offset-2 [&>*]:my-2 [&>*:first-child]:mt-0 [&>*:last-child]:mb-0"
+					: "font-display text-ink [&_a]:text-accent [&_a]:decoration-rule-strong mx-auto max-w-[68ch] text-[1.075rem] leading-relaxed [overflow-wrap:anywhere] [&_a]:underline [&_a]:underline-offset-2"
 			}
 		>
 			{blocks.map((block, index) => {
@@ -81,7 +81,7 @@ export function StoryProse({
 							<Tag
 								key={key}
 								id={block.id}
-								className={`scroll-mt-20 font-display font-semibold leading-tight ${continued ? "" : "first:mt-0"} ${HEADING_CLASS[block.level]}`}
+								className={`font-display scroll-mt-20 leading-tight font-semibold ${continued ? "" : "first:mt-0"} ${HEADING_CLASS[block.level]}`}
 							>
 								<InlineNodes nodes={block.children} />
 							</Tag>
@@ -97,7 +97,7 @@ export function StoryProse({
 						return (
 							<blockquote
 								key={key}
-								className="my-4 border-rule-strong border-l-4 pl-4 text-muted italic"
+								className="border-rule-strong text-muted my-4 border-l-4 pl-4 italic"
 							>
 								<InlineNodes nodes={block.children} />
 							</blockquote>
@@ -113,7 +113,7 @@ export function StoryProse({
 									<li
 										// biome-ignore lint/suspicious/noArrayIndexKey: static text, never reordered
 										key={itemIndex}
-										className="pl-1 marker:text-muted"
+										className="marker:text-muted pl-1"
 									>
 										<InlineNodes nodes={item} />
 									</li>
@@ -131,7 +131,7 @@ export function StoryProse({
 												<th
 													// biome-ignore lint/suspicious/noArrayIndexKey: static text, never reordered
 													key={cellIndex}
-													className="border-rule-strong border-b px-2 py-1.5 text-left align-bottom font-medium text-muted"
+													className="border-rule-strong text-muted border-b px-2 py-1.5 text-left align-bottom font-medium"
 												>
 													<InlineNodes nodes={cell} />
 												</th>

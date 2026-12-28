@@ -12,7 +12,7 @@ type Variant = keyof typeof VARIANTS;
 
 function buttonClass(variant: Variant, className?: string) {
 	return cn(
-		"inline-flex h-control shrink-0 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-lg border px-3.5 font-medium text-sm no-underline transition-colors disabled:cursor-default disabled:opacity-60",
+		"h-control inline-flex shrink-0 cursor-pointer items-center justify-center gap-2 rounded-lg border px-3.5 text-sm font-medium whitespace-nowrap no-underline transition-colors disabled:cursor-default disabled:opacity-60",
 		VARIANTS[variant],
 		className,
 	);

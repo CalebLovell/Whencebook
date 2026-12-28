@@ -61,17 +61,17 @@ export function LinesPicker({ lines }: { lines: readonly LineId[] }) {
 			width={columns * 190 + 32}
 			className={
 				lines.length < allLines.length
-					? "border-transparent bg-accent-soft text-accent hover:bg-accent-soft"
+					? "bg-accent-soft text-accent hover:bg-accent-soft border-transparent"
 					: undefined
 			}
 		>
 			<div className="flex flex-col gap-4">
 				<div className="flex items-start justify-between gap-4">
 					<div>
-						<h2 className="m-0 font-display font-semibold text-lg leading-tight">
+						<h2 className="font-display m-0 text-lg leading-tight font-semibold">
 							Which lines to show
 						</h2>
-						<p className="m-0 mt-0.5 text-muted text-sm">
+						<p className="text-muted m-0 mt-0.5 text-sm">
 							A line is everyone above one great-grandparent. Your choice stays
 							as you move between pages.
 						</p>
@@ -80,7 +80,7 @@ export function LinesPicker({ lines }: { lines: readonly LineId[] }) {
 						type="button"
 						onClick={() => choose(allLines)}
 						disabled={lines.length === allLines.length}
-						className="inline-flex h-8 shrink-0 cursor-pointer items-center gap-1 rounded-full px-3 text-accent text-sm hover:bg-wash disabled:cursor-default disabled:text-muted disabled:hover:bg-transparent"
+						className="text-accent hover:bg-wash disabled:text-muted inline-flex h-8 shrink-0 cursor-pointer items-center gap-1 rounded-full px-3 text-sm disabled:cursor-default disabled:hover:bg-transparent"
 					>
 						<Check aria-hidden="true" className="size-3.5" />
 						All lines
@@ -124,7 +124,7 @@ function FamilyColumn({
 	return (
 		<fieldset className="m-0 flex min-w-0 flex-col gap-0.5 border-0 p-0">
 			<legend className="contents">
-				<span className="flex items-center justify-between gap-1 border-rule border-b pb-1">
+				<span className="border-rule flex items-center justify-between gap-1 border-b pb-1">
 					<label className="flex min-w-0 cursor-pointer items-center gap-2">
 						<input
 							type="checkbox"
@@ -136,11 +136,11 @@ function FamilyColumn({
 							className="size-4 accent-[var(--accent)]"
 						/>
 						<span className="min-w-0">
-							<span className="block truncate font-display font-semibold">
+							<span className="font-display block truncate font-semibold">
 								{family.name}
 							</span>
 							{family.note ? (
-								<span className="block text-muted text-xs">{family.note}</span>
+								<span className="text-muted block text-xs">{family.note}</span>
 							) : null}
 						</span>
 					</label>
@@ -151,7 +151,7 @@ function FamilyColumn({
 				? members.map((line) => (
 						<span
 							key={line}
-							className="group flex items-center justify-between gap-1 rounded-md hover:bg-wash"
+							className="group hover:bg-wash flex items-center justify-between gap-1 rounded-md"
 						>
 							<label className="flex h-7 min-w-0 flex-1 cursor-pointer items-center gap-2 text-sm">
 								<input
@@ -175,7 +175,7 @@ function OnlyButton({ onClick }: { onClick: () => void }) {
 		<button
 			type="button"
 			onClick={onClick}
-			className="h-6 shrink-0 cursor-pointer rounded px-1.5 text-accent text-xs hover:bg-surface hover:underline"
+			className="text-accent hover:bg-surface h-6 shrink-0 cursor-pointer rounded px-1.5 text-xs hover:underline"
 		>
 			only
 		</button>

@@ -164,7 +164,7 @@ function Gallery({ documents }: { documents: DocumentSummary[] }) {
 		<>
 			<div className="flex min-h-5 flex-wrap items-center gap-3">
 				<PersonChip documents={documents} />
-				<p className="m-0 text-muted" aria-live="polite">
+				<p className="text-muted m-0" aria-live="polite">
 					{documents.length.toLocaleString("en-US")}{" "}
 					{documents.length === 1 ? "document" : "documents"}, oldest first
 				</p>
@@ -225,31 +225,31 @@ function DocumentCard({ document }: { document: DocumentSummary }) {
 			to="/documents/$objectId"
 			params={{ objectId: document.id }}
 			search={({ lines, kind, q, person }) => ({ lines, kind, q, person })}
-			className="flex h-full flex-col overflow-hidden rounded-xl border border-rule bg-surface text-ink no-underline shadow-raise transition-[border-color,box-shadow] hover:border-accent hover:shadow-float"
+			className="border-rule bg-surface text-ink shadow-raise hover:border-accent hover:shadow-float flex h-full flex-col overflow-hidden rounded-xl border no-underline transition-[border-color,box-shadow]"
 		>
 			<img
 				src={`/media/${document.id}?thumb`}
 				alt=""
 				loading="lazy"
 				decoding="async"
-				className="aspect-[4/3] w-full border-rule border-b bg-wash object-cover object-top"
+				className="border-rule bg-wash aspect-[4/3] w-full border-b object-cover object-top"
 			/>
 			<span className="flex flex-1 flex-col gap-1 p-3 text-sm">
-				<span className="flex items-center justify-between gap-2 text-muted text-xs">
+				<span className="text-muted flex items-center justify-between gap-2 text-xs">
 					<span className="truncate">{DOCUMENT_KIND_LABEL[document.kind]}</span>
 					<span className="shrink-0 tabular-nums">{document.date}</span>
 				</span>
-				<span className="line-clamp-3 font-semibold leading-snug [overflow-wrap:anywhere]">
+				<span className="line-clamp-3 leading-snug font-semibold [overflow-wrap:anywhere]">
 					{document.title}
 				</span>
 				{names.length > 0 ? (
-					<span className="line-clamp-2 text-muted text-xs [overflow-wrap:anywhere]">
+					<span className="text-muted line-clamp-2 text-xs [overflow-wrap:anywhere]">
 						{names.slice(0, 3).join(", ")}
 						{names.length > 3 ? ` and ${names.length - 3} more` : ""}
 					</span>
 				) : null}
 				{document.transcribed ? (
-					<span className="mt-auto flex items-center gap-1 text-accent text-xs">
+					<span className="text-accent mt-auto flex items-center gap-1 text-xs">
 						<FileText aria-hidden="true" className="size-3.5" />
 						Transcribed
 					</span>
@@ -273,7 +273,7 @@ function GalleryShell() {
 					<div
 						// biome-ignore lint/suspicious/noArrayIndexKey: placeholders have no identity
 						key={index}
-						className="overflow-hidden rounded-xl border border-rule bg-surface"
+						className="border-rule bg-surface overflow-hidden rounded-xl border"
 					>
 						<ShellBar className="aspect-[4/3] w-full rounded-none" />
 						<div className="flex flex-col gap-2 p-3">
