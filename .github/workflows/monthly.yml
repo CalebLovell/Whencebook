@@ -1,0 +1,30 @@
+name: monthly checks
+
+on:
+  schedule:
+    - cron: "0 14 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          # The website's own address only works on the computer that runs it
+          args: >-
+            --max-retries 3
+            --accept 200..=299,403,429
+            --exclude localhost
+            README.md
+            SPEC.md
+
+  all-browsers:
+    uses: ./.github/workflows/browsers.yml
+    with:
+      all-browsers: true

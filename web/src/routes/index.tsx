@@ -452,11 +452,12 @@ function LineCard({ line }: { line: LineSummary }) {
 	return (
 		<article className="flex h-full flex-col gap-2 rounded-xl border border-rule bg-surface px-4 py-3 shadow-raise">
 			<div className="flex min-w-0 flex-wrap items-baseline justify-between gap-x-3">
-				<h4 className="m-0 font-display font-semibold text-xl leading-tight">
+				<h3 className="m-0 font-display font-semibold text-xl leading-tight">
 					{lineName(structure, line.line)}
-				</h4>
+				</h3>
 				<span className="text-muted text-sm tabular-nums">
-					{line.ancestors} ancestors, {line.depth + 1} generations
+					{line.ancestors} {line.ancestors === 1 ? "ancestor" : "ancestors"},{" "}
+					{line.depth + 1} {line.depth === 0 ? "generation" : "generations"}
 				</span>
 			</div>
 			<p className="m-0 flex flex-wrap items-center gap-x-2.5 gap-y-1 text-sm">

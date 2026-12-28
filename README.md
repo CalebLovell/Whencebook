@@ -14,15 +14,14 @@ Try it on [a made-up family](#try-it-on-the-made-up-family) in a few minutes
 [![Reads: Gramps XML 1.7.2](https://img.shields.io/badge/Reads-Gramps%20XML%201.7.2-2F7D55)](https://gramps-project.org)
 [![React 19](https://img.shields.io/badge/React-19-149ECA?logo=react&logoColor=white)](web)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](web)
-[![Python: 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](#what-you-need)
+[![Python: 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)](src/whencebook)
 [![License: GPL v3](https://img.shields.io/badge/License-GPL%20v3-5B6470)](LICENSE)
 
 [**Pages**](#pages) ·
 [**How it works**](#how-it-works) ·
-[**Quick start**](#quick-start) ·
-[**The data**](#the-data) ·
-[**Full spec**](SPEC.md) ·
-[**Report a bug**](https://github.com/CalebLovell/Whencebook/issues)
+[**Try it**](#try-it-on-the-made-up-family) ·
+[**Data format**](SPEC.md) ·
+[**Report a bug**](https://github.com/CalebLovell/Whencebook/issues/new/choose)
 
 <br />
 
@@ -107,19 +106,9 @@ website has no login, so keep it on your own computer.
 > [!WARNING]
 > Your family's folder names living people. If you put it on GitHub, make that repo private.
 
-## What you need
+## Try it on the made-up family
 
-| Part | What it's for |
-| --- | --- |
-| [Node](https://nodejs.org) 22.13 or newer | the website |
-| [Python](https://www.python.org) 3.11 or newer | starting and checking a folder of your own |
-| [Gramps 6.0](https://gramps-project.org) | keeping your own tree |
-
-All three are free. To look at the made-up family you need only Node.
-
-## Quick start
-
-### Try it on the made-up family
+You need [Node](https://nodejs.org) 22.13 or newer.
 
 ```bash
 git clone https://github.com/CalebLovell/Whencebook.git
@@ -128,9 +117,14 @@ npm install
 npm start
 ```
 
-Then open http://localhost:3100. Press Ctrl+C to stop it.
+Then open http://localhost:3100.
 
-### Show your own family
+<details>
+<summary><b>Show your own family</b></summary>
+<br />
+
+You also need [Python](https://www.python.org) 3.11 or newer and [Gramps 6.0](https://gramps-project.org).
+Both are free.
 
 1. Put your tree in Gramps. If it's on Ancestry or in another program, export it there as a GEDCOM file
    and import that.
@@ -153,74 +147,10 @@ Then open http://localhost:3100. Press Ctrl+C to stop it.
    ```
 
 A plain tree shows its people, charts and dates straight away. The grades, crossings and proofs appear as
-you add them, in the way [the spec](SPEC.md) describes.
+you add them, in the way [the data format](SPEC.md) describes. To list what's missing, run
+`whencebook-check ../my-family` from the `Whencebook` folder.
 
-## The data
-
-```
-my-family/
-├── family.json              the family's settings
-├── tree/tree.gramps.xml     the tree
-├── research/
-│   ├── proofs/              the written case for each question
-│   └── log/                 what was searched, and what was found or not
-├── history/                 the family's story, in chapters
-├── media/                   photos and saved records
-├── changes/                 each change made to the tree
-├── notes/                   where the work stands
-└── private/                 anything that names living people
-```
-
-See [a complete example](examples/sample-family).
-
-| Rule | Why |
-| --- | --- |
-| Every event has a source, with how far to trust it | you can check any fact |
-| A parent link is graded | a guess never looks like a fact |
-| Living people are private, and named only in the tree, `private/`, `changes/` and `archive/` | the rest can be shared with relatives |
-| An immigrant is tagged, and so is a dead end | you can see why a line stops |
-
-[SPEC.md](SPEC.md) has all of them.
-
-### Check a folder
-
-```bash
-whencebook-check ../my-family
-```
-
-It lists every problem it finds. A tree fresh from another program will have plenty, and the website works
-all the same.
-
-### Read one from Python
-
-```python
-from whencebook import DataRepo
-
-tree = DataRepo.find("examples/sample-family").tree()
-
-for head in tree.line_heads():
-    print(head.name)
-    for generation, person in tree.walk(head.id):
-        print("  " * generation, person.name, person.grade)
-```
-
-## What's in this repo
-
-| Path | What it holds |
-| --- | --- |
-| [`web/`](web) | the website: React, TanStack Start and Tailwind |
-| [`SPEC.md`](SPEC.md) | the data format in full |
-| [`src/whencebook/`](src/whencebook) | the Python reader, the checks and the template for a new folder |
-| [`examples/sample-family/`](examples/sample-family) | the made-up family |
-| [`tools/make_sample.py`](tools/make_sample.py) | the script that writes the made-up family |
-| [`tests/`](tests) | tests for the format |
-
-## Contributing
-
-- `python -m pytest` tests the format. In `web/`, `npm test` and `npm run check` cover the website.
-- Please keep real people's data out of issues and pull requests.
-
-Found a mistake or have an idea? [Open an issue](https://github.com/CalebLovell/Whencebook/issues).
+</details>
 
 ## License and credits
 

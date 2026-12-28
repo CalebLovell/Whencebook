@@ -35,4 +35,7 @@ const site = spawn(
 		env: { ...process.env, FAMILY_DATA: folder, PORT: values.port },
 	},
 );
+// Stopping this stops the website too, however it is stopped.
+for (const signal of ["SIGINT", "SIGTERM", "SIGHUP"])
+	process.on(signal, () => site.kill(signal));
 site.on("exit", (code) => process.exit(code ?? 0));
