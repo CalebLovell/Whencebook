@@ -182,7 +182,12 @@ export function LifeChart({ person }: { person: PersonDetail }) {
 	const ROW = 26;
 
 	return (
-		<div className="overflow-x-auto pb-1">
+		<section
+			aria-label="Life chart"
+			// biome-ignore lint/a11y/noNoninteractiveTabindex: lets the keyboard scroll it on a narrow screen
+			tabIndex={0}
+			className="overflow-x-auto pb-1"
+		>
 			<div className="relative mx-auto min-w-[720px] px-14">
 				<div className="relative" style={{ height: aboveRows * ROW + 8 }}>
 					{above.map((item, index) => (
@@ -292,7 +297,7 @@ export function LifeChart({ person }: { person: PersonDetail }) {
 					</Lane>
 				) : null}
 			</div>
-		</div>
+		</section>
 	);
 }
 

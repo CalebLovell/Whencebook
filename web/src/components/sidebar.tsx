@@ -348,7 +348,13 @@ export function AppShell({
 		return () => window.cancelAnimationFrame(frame);
 	}, [focusSearch]);
 	const motion = ready
-		? "transition-[width,padding,translate] duration-200"
+		? cn(
+				"duration-200",
+				// Hidden once it has slid away, but shown at once, so the search can take the focus.
+				drawerOpen
+					? "transition-[width,padding,translate]"
+					: "transition-[width,padding,translate,visibility]",
+			)
 		: "";
 
 	return (
@@ -367,7 +373,7 @@ export function AppShell({
 				aria-label="Menu"
 				className={cn(
 					"fixed inset-y-0 left-0 z-40 flex w-72 flex-col overflow-y-auto overflow-x-hidden border-rule border-r bg-surface [scrollbar-width:thin]",
-					drawerOpen ? "translate-x-0" : "-translate-x-full",
+					drawerOpen ? "translate-x-0" : "-translate-x-full max-lg:invisible",
 					"lg:translate-x-0",
 					rail ? "lg:w-14" : "lg:w-60",
 					motion,

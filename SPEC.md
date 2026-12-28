@@ -1,4 +1,4 @@
-# The Whencebook data format, version 1.0
+# The Whencebook data format, version 1.1
 
 A family's research data, in a shape any tool can rely on: one family tree with every fact cited, the written proofs and research logs behind it, and a manifest with the family's own settings. A data repo is "in the format" when it passes the conformance tests at the version its manifest declares:
 

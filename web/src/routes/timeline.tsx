@@ -333,7 +333,7 @@ function Entry({ entry, lines }: { entry: TimelineEntry; lines: LineId[] }) {
 								<Link
 									to="/people/$personKey"
 									params={{ personKey: person.key }}
-									className="text-accent no-underline hover:underline"
+									className="text-accent underline decoration-1 underline-offset-2"
 								>
 									{person.name}
 								</Link>
