@@ -9,7 +9,7 @@ import { cn } from "~/lib/utils.ts";
  */
 export function FilterRow({ children }: { children: ReactNode }) {
 	return (
-		<div className="-mx-page flex items-center gap-x-4 gap-y-2 px-page max-sm:overflow-x-auto max-sm:pb-0.5 sm:flex-wrap max-sm:[mask-image:linear-gradient(to_right,transparent,#000_12px,#000_calc(100%-28px),transparent)] max-sm:[scrollbar-width:none]">
+		<div className="-mx-page px-page flex items-center gap-x-4 gap-y-2 max-sm:[scrollbar-width:none] max-sm:overflow-x-auto max-sm:[mask-image:linear-gradient(to_right,transparent,#000_12px,#000_calc(100%-28px),transparent)] max-sm:pb-0.5 sm:flex-wrap">
 			{children}
 		</div>
 	);
@@ -30,7 +30,7 @@ export function FilterGroup({
 			aria-label={label}
 			className="flex min-w-0 items-baseline gap-2 max-sm:shrink-0"
 		>
-			<span aria-hidden="true" className="shrink-0 text-muted text-sm">
+			<span aria-hidden="true" className="text-muted shrink-0 text-sm">
 				{label}
 			</span>
 			<div className={cn("flex gap-1 sm:flex-wrap", className)}>{children}</div>
@@ -67,9 +67,9 @@ const FilterAnchor = forwardRef<HTMLAnchorElement, FilterAnchorProps>(
 				ref={ref}
 				aria-current={selected ? "true" : undefined}
 				className={cn(
-					"inline-flex h-8 pointer-coarse:h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-2.5 text-sm no-underline transition-colors sm:max-xl:px-2",
+					"inline-flex h-8 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-sm whitespace-nowrap no-underline transition-colors sm:max-xl:px-2 pointer-coarse:h-9",
 					selected
-						? "bg-accent-soft font-semibold text-accent"
+						? "bg-accent-soft text-accent font-semibold"
 						: "text-ink hover:bg-wash",
 					className,
 				)}
@@ -89,7 +89,7 @@ const FilterAnchor = forwardRef<HTMLAnchorElement, FilterAnchorProps>(
 				{count === undefined ? null : (
 					<span
 						className={cn(
-							"font-normal text-xs tabular-nums sm:max-xl:hidden",
+							"text-xs font-normal tabular-nums sm:max-xl:hidden",
 							selected ? "text-accent" : "text-muted",
 						)}
 					>
@@ -115,7 +115,7 @@ export function Views({
 	return (
 		<nav
 			aria-label={label}
-			className="flex max-w-full gap-0.5 overflow-x-auto rounded-lg bg-wash p-0.5 [scrollbar-width:none]"
+			className="bg-wash flex max-w-full [scrollbar-width:none] gap-0.5 overflow-x-auto rounded-lg p-0.5"
 		>
 			{children}
 		</nav>
@@ -135,9 +135,9 @@ const ViewAnchor = forwardRef<HTMLAnchorElement, ViewAnchorProps>(
 				ref={ref}
 				aria-current={selected ? "page" : undefined}
 				className={cn(
-					"inline-flex h-8 pointer-coarse:h-9 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-md px-2.5 text-sm no-underline transition-colors",
+					"inline-flex h-8 shrink-0 items-center gap-1.5 rounded-md px-2.5 text-sm whitespace-nowrap no-underline transition-colors pointer-coarse:h-9",
 					selected
-						? "bg-surface font-semibold text-ink shadow-raise"
+						? "bg-surface text-ink shadow-raise font-semibold"
 						: "text-muted hover:text-ink",
 				)}
 			>
@@ -168,14 +168,14 @@ export function FilterSearch({
 			<span className="sr-only">{label}</span>
 			<Icon
 				aria-hidden="true"
-				className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted"
+				className="text-muted pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2"
 			/>
 			<input
 				type="search"
 				value={value}
 				placeholder={label}
 				onChange={(event) => onChange(event.target.value)}
-				className="h-8 pointer-coarse:h-9 w-full rounded-full border border-rule-strong bg-surface pr-3 pl-9 text-ink text-sm placeholder:text-muted"
+				className="border-rule-strong bg-surface text-ink placeholder:text-muted h-8 w-full rounded-full border pr-3 pl-9 text-sm pointer-coarse:h-9"
 			/>
 		</label>
 	);

@@ -4,7 +4,7 @@ export function ShellBar({ className }: { className?: string }) {
 	return (
 		<span
 			aria-hidden="true"
-			className={cn("block animate-pulse rounded bg-wash", className)}
+			className={cn("bg-wash block animate-pulse rounded", className)}
 		/>
 	);
 }

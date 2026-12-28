@@ -5,7 +5,7 @@ import { Children, type ReactNode } from "react";
 export function Crumbs({ children }: { children: ReactNode }) {
 	return (
 		<nav aria-label="Breadcrumb">
-			<ol className="m-0 flex list-none flex-wrap items-center gap-1.5 p-0 text-muted text-sm [&_a:hover]:underline [&_a]:text-accent [&_a]:no-underline">
+			<ol className="text-muted [&_a]:text-accent m-0 flex list-none flex-wrap items-center gap-1.5 p-0 text-sm [&_a]:no-underline [&_a:hover]:underline">
 				{Children.toArray(children).map((child, index) => (
 					<li
 						// biome-ignore lint/suspicious/noArrayIndexKey: a trail never reorders

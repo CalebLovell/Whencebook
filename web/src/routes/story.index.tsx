@@ -38,7 +38,7 @@ function ChapterList() {
 				role="status"
 				aria-busy="true"
 				aria-label="Loading chapters"
-				className="grid gap-page sm:grid-cols-2 xl:grid-cols-3"
+				className="gap-page grid sm:grid-cols-2 xl:grid-cols-3"
 			>
 				{[0, 1, 2].map((key) => (
 					<Card key={key} className="flex flex-col gap-2">
@@ -68,7 +68,7 @@ function ChapterList() {
 	}
 
 	return (
-		<ol className="m-0 grid animate-fade-in list-none gap-page p-0 sm:grid-cols-2 xl:grid-cols-3">
+		<ol className="animate-fade-in gap-page m-0 grid list-none p-0 sm:grid-cols-2 xl:grid-cols-3">
 			{query.data.map((chapter) => (
 				<li
 					key={chapter.slug}
@@ -77,7 +77,7 @@ function ChapterList() {
 					<Link
 						to="/story/$chapter"
 						params={{ chapter: chapter.slug }}
-						className="flex w-full flex-col gap-1.5 rounded-xl border border-rule bg-surface p-5 text-ink no-underline shadow-raise transition-[border-color,box-shadow] hover:border-accent hover:shadow-float"
+						className="border-rule bg-surface text-ink shadow-raise hover:border-accent hover:shadow-float flex w-full flex-col gap-1.5 rounded-xl border p-5 no-underline transition-[border-color,box-shadow]"
 					>
 						<span className="text-muted text-sm">
 							{chapter.number === 0
@@ -88,8 +88,8 @@ function ChapterList() {
 							className={cn(
 								"font-display leading-tight",
 								chapter.number === 0
-									? "font-medium text-3xl sm:text-4xl"
-									: "font-semibold text-2xl",
+									? "text-3xl font-medium sm:text-4xl"
+									: "text-2xl font-semibold",
 							)}
 						>
 							{chapter.title}
@@ -99,7 +99,7 @@ function ChapterList() {
 								{chapter.subtitle}
 							</span>
 						) : null}
-						<span className="mt-auto flex items-center gap-1 pt-3 text-muted text-sm">
+						<span className="text-muted mt-auto flex items-center gap-1 pt-3 text-sm">
 							<Clock aria-hidden="true" className="size-3.5" />
 							{readingMinutes(chapter.words)} min read
 						</span>

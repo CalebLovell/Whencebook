@@ -77,12 +77,12 @@ function StoryVisual({
 			return <ShipNote item={item} />;
 		case "fact":
 			return (
-				<aside className="rounded-md border-rule-strong border-l-4 bg-wash px-3 py-2.5 text-sm leading-relaxed">
-					<p className="m-0 flex items-center gap-1.5 font-display font-semibold text-ink">
-						<BookMarked aria-hidden="true" className="size-4 text-muted" />
+				<aside className="border-rule-strong bg-wash rounded-md border-l-4 px-3 py-2.5 text-sm leading-relaxed">
+					<p className="font-display text-ink m-0 flex items-center gap-1.5 font-semibold">
+						<BookMarked aria-hidden="true" className="text-muted size-4" />
 						{item.title}
 					</p>
-					<p className="m-0 mt-1 text-ink">
+					<p className="text-ink m-0 mt-1">
 						<InlineNodes nodes={item.text} />
 					</p>
 				</aside>
@@ -92,7 +92,7 @@ function StoryVisual({
 				<Link
 					to="/people/$personKey"
 					params={{ personKey: item.key }}
-					className="group flex items-center gap-3 rounded-md border border-rule px-3 py-2 text-ink no-underline transition-colors hover:border-rule-strong hover:bg-wash"
+					className="group border-rule text-ink hover:border-rule-strong hover:bg-wash flex items-center gap-3 rounded-md border px-3 py-2 no-underline transition-colors"
 				>
 					<PersonPhoto
 						src={item.photo}
@@ -100,7 +100,7 @@ function StoryVisual({
 						className="size-12 shrink-0 rounded-full"
 					/>
 					<span className="flex min-w-0 flex-col">
-						<span className="font-display font-semibold leading-tight">
+						<span className="font-display leading-tight font-semibold">
 							{item.name}
 						</span>
 						<span className="text-muted text-xs">
@@ -109,22 +109,22 @@ function StoryVisual({
 					</span>
 					<ArrowRight
 						aria-hidden="true"
-						className="ml-auto size-4 shrink-0 text-muted group-hover:text-ink"
+						className="text-muted group-hover:text-ink ml-auto size-4 shrink-0"
 					/>
 				</Link>
 			);
 		case "journey":
 			return (
 				<figure className="m-0">
-					<div className="overflow-hidden rounded-md border border-rule">
+					<div className="border-rule overflow-hidden rounded-md border">
 						<StoryJourneyMap stops={item.stops} />
 					</div>
 					<figcaption className="mt-2 text-sm">
-						<span className="flex items-center gap-1.5 font-display font-semibold">
-							<Route aria-hidden="true" className="size-4 text-muted" />
+						<span className="font-display flex items-center gap-1.5 font-semibold">
+							<Route aria-hidden="true" className="text-muted size-4" />
 							{item.title}
 						</span>
-						<ol className="m-0 mt-1 flex list-none flex-wrap gap-x-1 p-0 text-muted text-xs">
+						<ol className="text-muted m-0 mt-1 flex list-none flex-wrap gap-x-1 p-0 text-xs">
 							{item.stops.map((stop, index) => (
 								<li key={stop.label}>
 									<span className="tabular-nums">{index + 1}.</span>{" "}
@@ -143,28 +143,28 @@ function StoryVisual({
 
 function ShipNote({ item }: { item: Extract<Visual, { kind: "ship" }> }) {
 	return (
-		<aside className="rounded-md border border-rule bg-wash px-3 py-2.5 text-sm">
+		<aside className="border-rule bg-wash rounded-md border px-3 py-2.5 text-sm">
 			<p className="m-0 flex items-baseline gap-2">
 				<Ship
 					aria-hidden="true"
-					className="size-4 shrink-0 self-center text-immigrant"
+					className="text-immigrant size-4 shrink-0 self-center"
 				/>
-				<span className="font-display font-semibold text-base italic">
+				<span className="font-display text-base font-semibold italic">
 					{item.name}
 				</span>
-				<span className="ml-auto shrink-0 text-muted text-xs">{item.date}</span>
+				<span className="text-muted ml-auto shrink-0 text-xs">{item.date}</span>
 			</p>
-			<p className="m-0 mt-1 text-muted text-xs">
+			<p className="text-muted m-0 mt-1 text-xs">
 				{item.from} → {item.to}
 			</p>
 			{item.aboard ? (
-				<p className="m-0 mt-1.5 text-ink">
+				<p className="text-ink m-0 mt-1.5">
 					<span className="text-muted">Aboard: </span>
 					{item.aboard}
 				</p>
 			) : null}
 			{item.note.length ? (
-				<p className="m-0 mt-1.5 text-ink leading-relaxed">
+				<p className="text-ink m-0 mt-1.5 leading-relaxed">
 					<InlineNodes nodes={item.note} />
 				</p>
 			) : null}
@@ -205,7 +205,7 @@ function StoryImage({
 			<button
 				type="button"
 				onClick={() => dialog.current?.showModal()}
-				className="block w-full cursor-zoom-in overflow-hidden rounded-md border border-rule bg-wash p-0"
+				className="border-rule bg-wash block w-full cursor-zoom-in overflow-hidden rounded-md border p-0"
 				aria-label={`Enlarge: ${alt}`}
 			>
 				<img
@@ -217,9 +217,9 @@ function StoryImage({
 					className="block w-full object-contain"
 				/>
 			</button>
-			<figcaption className="mt-2 text-ink text-sm leading-snug">
+			<figcaption className="text-ink mt-2 text-sm leading-snug">
 				<InlineNodes nodes={item.caption} />
-				<span className="mt-1 block text-muted text-xs">
+				<span className="text-muted mt-1 block text-xs">
 					{item.source ? (
 						<a href={item.source} target="_blank" rel="noreferrer">
 							{item.credit}
@@ -244,7 +244,7 @@ function StoryImage({
 						);
 					}
 				}}
-				className="m-auto max-h-[94vh] max-w-[94vw] rounded-lg border border-rule bg-surface p-3 text-ink backdrop:bg-black/70"
+				className="border-rule bg-surface text-ink m-auto max-h-[94vh] max-w-[94vw] rounded-lg border p-3 backdrop:bg-black/70"
 			>
 				<div className="flex flex-col gap-2">
 					<img
@@ -260,7 +260,7 @@ function StoryImage({
 						<button
 							type="button"
 							onClick={() => dialog.current && stepPicture(dialog.current, -1)}
-							className="ml-auto flex size-control shrink-0 items-center justify-center rounded-md border border-rule bg-surface hover:bg-wash"
+							className="size-control border-rule bg-surface hover:bg-wash ml-auto flex shrink-0 items-center justify-center rounded-md border"
 							aria-label="Previous picture (left arrow)"
 						>
 							<ChevronLeft aria-hidden="true" className="size-4" />
@@ -268,7 +268,7 @@ function StoryImage({
 						<button
 							type="button"
 							onClick={() => dialog.current && stepPicture(dialog.current, 1)}
-							className="flex size-control shrink-0 items-center justify-center rounded-md border border-rule bg-surface hover:bg-wash"
+							className="size-control border-rule bg-surface hover:bg-wash flex shrink-0 items-center justify-center rounded-md border"
 							aria-label="Next picture (right arrow)"
 						>
 							<ChevronRight aria-hidden="true" className="size-4" />
@@ -276,7 +276,7 @@ function StoryImage({
 						<button
 							type="button"
 							onClick={() => dialog.current?.close()}
-							className="flex size-control shrink-0 items-center justify-center rounded-md border border-rule bg-surface hover:bg-wash"
+							className="size-control border-rule bg-surface hover:bg-wash flex shrink-0 items-center justify-center rounded-md border"
 							aria-label="Close"
 						>
 							<X aria-hidden="true" className="size-4" />

@@ -53,19 +53,19 @@ export function Popover({
 				className={cn(
 					"inline-flex shrink-0 cursor-pointer items-center justify-center gap-1.5 rounded-full border text-sm transition-colors",
 					iconOnly
-						? "size-8 border-transparent text-muted hover:bg-wash hover:text-ink"
-						: "h-8 border-rule-strong bg-surface px-3 font-medium text-ink hover:bg-wash",
+						? "text-muted hover:bg-wash hover:text-ink size-8 border-transparent"
+						: "border-rule-strong bg-surface text-ink hover:bg-wash h-8 px-3 font-medium",
 					open && "bg-wash text-ink",
 					className,
 				)}
 			>
-				<Icon aria-hidden="true" className="size-4 shrink-0 text-muted" />
+				<Icon aria-hidden="true" className="text-muted size-4 shrink-0" />
 				{iconOnly ? null : (
 					<>
 						<span className="max-w-48 truncate">{label}</span>
 						<ChevronDown
 							aria-hidden="true"
-							className="size-3.5 shrink-0 text-muted"
+							className="text-muted size-3.5 shrink-0"
 						/>
 					</>
 				)}
@@ -82,7 +82,7 @@ export function Popover({
 					width,
 					maxHeight: `calc(100dvh - ${place.top}px - 1rem)`,
 				}}
-				className="fixed inset-auto m-0 max-w-[calc(100vw-1.5rem)] overflow-y-auto rounded-xl border border-rule bg-surface p-4 text-ink shadow-float max-sm:top-auto! max-sm:right-0! max-sm:bottom-0! max-sm:left-0! max-sm:max-h-[80dvh]! max-sm:w-full! max-sm:max-w-none max-sm:rounded-b-none max-sm:pb-8 max-sm:backdrop:bg-ink/40"
+				className="border-rule bg-surface text-ink shadow-float max-sm:backdrop:bg-ink/40 fixed inset-auto m-0 max-w-[calc(100vw-1.5rem)] overflow-y-auto rounded-xl border p-4 max-sm:top-auto! max-sm:right-0! max-sm:bottom-0! max-sm:left-0! max-sm:max-h-[80dvh]! max-sm:w-full! max-sm:max-w-none max-sm:rounded-b-none max-sm:pb-8"
 			>
 				{children}
 			</div>

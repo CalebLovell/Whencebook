@@ -87,7 +87,7 @@ function AncestorRow({ node, depth }: { node: AncestorNode; depth: number }) {
 			className={cn(
 				"relative",
 				depth > 0 &&
-					"before:absolute before:top-0 before:bottom-0 before:-left-4 before:border-rule-strong before:border-l after:absolute after:top-4 after:-left-4 after:w-3 after:border-rule-strong after:border-t last:before:bottom-auto last:before:h-4",
+					"before:border-rule-strong after:border-rule-strong before:absolute before:top-0 before:bottom-0 before:-left-4 before:border-l after:absolute after:top-4 after:-left-4 after:w-3 after:border-t last:before:bottom-auto last:before:h-4",
 			)}
 		>
 			<div className="flex items-start gap-x-2 py-0.5">
@@ -97,7 +97,7 @@ function AncestorRow({ node, depth }: { node: AncestorNode; depth: number }) {
 						onClick={() => setOpen(!open)}
 						aria-expanded={open}
 						aria-label={`${open ? "Hide" : "Show"} ${name}'s parents`}
-						className="-ml-1 inline-flex size-6 shrink-0 cursor-pointer items-center justify-center rounded text-muted hover:bg-wash hover:text-ink"
+						className="text-muted hover:bg-wash hover:text-ink -ml-1 inline-flex size-6 shrink-0 cursor-pointer items-center justify-center rounded"
 					>
 						{open ? (
 							<ChevronDown aria-hidden="true" className="size-4" />
@@ -154,7 +154,7 @@ function PersonRow({ person }: { person: PersonSummary }) {
 			>
 				<Tip text={proof}>
 					<span
-						className="inline-block size-3 shrink-0 rounded-sm border border-rule-strong"
+						className="border-rule-strong inline-block size-3 shrink-0 rounded-sm border"
 						style={{ background: proofFill(person.ancestorProof) }}
 					/>
 					<span className="sr-only">{proof}:</span>
@@ -163,7 +163,7 @@ function PersonRow({ person }: { person: PersonSummary }) {
 					<Link
 						to="/people/$personKey"
 						params={{ personKey: person.key }}
-						className="font-display text-[1.05rem] text-ink no-underline hover:text-accent hover:underline hover:underline-offset-2"
+						className="font-display text-ink hover:text-accent text-[1.05rem] no-underline hover:underline hover:underline-offset-2"
 					>
 						{person.name}
 					</Link>
@@ -178,7 +178,7 @@ function PersonRow({ person }: { person: PersonSummary }) {
 				<span className="text-muted text-sm">b. {person.birthPlace}</span>
 			) : null}
 			{endFlag ? (
-				<span className="inline-flex items-center gap-1 rounded-full bg-wash px-2 py-px text-xs">
+				<span className="bg-wash inline-flex items-center gap-1 rounded-full px-2 py-px text-xs">
 					<EndFlag endFlag={endFlag} className="h-2.5 w-[15px] shrink-0" />
 					{endFlag.label}
 				</span>

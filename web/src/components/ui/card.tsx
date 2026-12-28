@@ -6,7 +6,7 @@ export function Card({ className, ...props }: ComponentProps<"section">) {
 		<section
 			{...props}
 			className={cn(
-				"min-w-0 rounded-xl border border-rule bg-surface p-page shadow-raise",
+				"border-rule bg-surface p-page shadow-raise min-w-0 rounded-xl border",
 				className,
 			)}
 		/>
@@ -18,7 +18,7 @@ export function CardTitle({ className, ...props }: ComponentProps<"h2">) {
 		<h2
 			{...props}
 			className={cn(
-				"m-0 font-display font-semibold text-ink text-xl leading-tight",
+				"font-display text-ink m-0 text-xl leading-tight font-semibold",
 				className,
 			)}
 		/>

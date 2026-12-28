@@ -156,13 +156,13 @@ function Logs({ logs }: { logs: ResearchIndex["logs"] }) {
 			</Nothing>
 		);
 	return (
-		<div className="flex animate-fade-in flex-col gap-6">
+		<div className="animate-fade-in flex flex-col gap-6">
 			{dates.map((date) => (
 				<section
 					key={date}
 					className="grid gap-x-6 gap-y-2 md:grid-cols-[8rem_minmax(0,1fr)]"
 				>
-					<h2 className="m-0 font-display font-semibold text-xl md:pt-3">
+					<h2 className="font-display m-0 text-xl font-semibold md:pt-3">
 						{date || "No date"}
 					</h2>
 					<Card className="p-2">

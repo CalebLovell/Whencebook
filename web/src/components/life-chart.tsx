@@ -195,7 +195,7 @@ export function LifeChart({ person }: { person: PersonDetail }) {
 							// biome-ignore lint/suspicious/noArrayIndexKey: events can repeat
 							key={`stem-${index}`}
 							aria-hidden="true"
-							className="absolute bottom-0 w-px bg-rule-strong"
+							className="bg-rule-strong absolute bottom-0 w-px"
 							style={{ left: `${item.at}%`, height: item.row * ROW + 6 }}
 						/>
 					))}
@@ -204,7 +204,7 @@ export function LifeChart({ person }: { person: PersonDetail }) {
 							// biome-ignore lint/suspicious/noArrayIndexKey: events can repeat
 							key={index}
 							title={item.title}
-							className="absolute flex -translate-x-1/2 items-center gap-1 whitespace-nowrap rounded bg-surface px-1 text-[13px]"
+							className="bg-surface absolute flex -translate-x-1/2 items-center gap-1 rounded px-1 text-[13px] whitespace-nowrap"
 							style={{ left: `${item.labelAt}%`, bottom: item.row * ROW + 6 }}
 						>
 							{item.icon ? (
@@ -227,23 +227,23 @@ export function LifeChart({ person }: { person: PersonDetail }) {
 					))}
 				</div>
 				<div className="relative h-10">
-					<span className="absolute inset-x-0 top-3 h-1 rounded-full bg-rule-strong" />
-					<span className="absolute top-2 left-0 size-3 -translate-x-1/2 rounded-full bg-muted ring-2 ring-surface" />
-					<span className="absolute top-2 right-0 size-3 translate-x-1/2 rounded-full bg-ink ring-2 ring-surface" />
-					<span className="absolute top-6 left-0 -translate-x-1/2 font-medium text-xs tabular-nums">
+					<span className="bg-rule-strong absolute inset-x-0 top-3 h-1 rounded-full" />
+					<span className="bg-muted ring-surface absolute top-2 left-0 size-3 -translate-x-1/2 rounded-full ring-2" />
+					<span className="bg-ink ring-surface absolute top-2 right-0 size-3 translate-x-1/2 rounded-full ring-2" />
+					<span className="absolute top-6 left-0 -translate-x-1/2 text-xs font-medium tabular-nums">
 						{bornYear}
 					</span>
-					<span className="absolute top-6 right-0 translate-x-1/2 font-medium text-xs tabular-nums">
+					<span className="absolute top-6 right-0 translate-x-1/2 text-xs font-medium tabular-nums">
 						{diedYear}
 					</span>
 					{decades.map((year) => (
 						<span key={year} aria-hidden="true">
 							<span
-								className="absolute top-2.5 h-2 w-px bg-surface"
+								className="bg-surface absolute top-2.5 h-2 w-px"
 								style={{ left: `${at(year)}%` }}
 							/>
 							<span
-								className="absolute top-6 -translate-x-1/2 text-muted text-xs tabular-nums"
+								className="text-muted absolute top-6 -translate-x-1/2 text-xs tabular-nums"
 								style={{ left: `${at(year)}%` }}
 							>
 								{year}
@@ -258,13 +258,13 @@ export function LifeChart({ person }: { person: PersonDetail }) {
 								// biome-ignore lint/suspicious/noArrayIndexKey: names can repeat
 								key={index}
 								title={child.title}
-								className="absolute flex -translate-x-1/2 flex-col items-center whitespace-nowrap text-[13px]"
+								className="absolute flex -translate-x-1/2 flex-col items-center text-[13px] whitespace-nowrap"
 								style={{ left: `${child.labelAt}%`, top: child.row * ROW }}
 							>
 								<span className="flex items-center gap-1">
 									<span
 										aria-hidden="true"
-										className="size-2 rounded-full bg-ink"
+										className="bg-ink size-2 rounded-full"
 									/>
 									{child.bare ? (
 										<span className="sr-only">{child.label}</span>
@@ -283,7 +283,7 @@ export function LifeChart({ person }: { person: PersonDetail }) {
 								// biome-ignore lint/suspicious/noArrayIndexKey: places can repeat
 								key={index}
 								title={place.title}
-								className="absolute flex -translate-x-1/2 items-center gap-1 whitespace-nowrap text-[13px] text-muted"
+								className="text-muted absolute flex -translate-x-1/2 items-center gap-1 text-[13px] whitespace-nowrap"
 								style={{ left: `${place.labelAt}%`, top: place.row * ROW }}
 							>
 								<Home aria-hidden="true" className="size-3" />
@@ -311,8 +311,8 @@ function Lane({
 	children: ReactNode;
 }) {
 	return (
-		<div className="relative mt-2 border-rule border-t border-dashed pt-2">
-			<span className="absolute top-2 -left-14 text-muted text-xs">
+		<div className="border-rule relative mt-2 border-t border-dashed pt-2">
+			<span className="text-muted absolute top-2 -left-14 text-xs">
 				{label}
 			</span>
 			<div className="relative" style={{ height }}>

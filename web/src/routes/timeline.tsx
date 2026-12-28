@@ -150,14 +150,14 @@ function Timeline({
 	const after = centuries[centuries.indexOf(century) + 1];
 	const decades = [...new Set(shown.map(({ year }) => decadeOf(year)))];
 	return (
-		<div className="flex animate-fade-in flex-col gap-page">
+		<div className="animate-fade-in gap-page flex flex-col">
 			<Decades entries={entries} century={century} />
 			<div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
 				<p
 					className="m-0 flex flex-wrap items-baseline gap-x-3"
 					aria-live="polite"
 				>
-					<span className="font-display font-medium text-3xl">
+					<span className="font-display text-3xl font-medium">
 						The {century}s
 					</span>
 					<span className="text-muted">
@@ -174,10 +174,10 @@ function Timeline({
 					aria-label={`${decade}s`}
 					className="grid scroll-mt-[calc(var(--header-h)+1rem)] gap-3 sm:grid-cols-[4.5rem_minmax(0,1fr)]"
 				>
-					<h2 className="m-0 font-display font-semibold text-xl sm:sticky sm:top-[calc(var(--header-h)+1rem)] sm:self-start">
+					<h2 className="font-display m-0 text-xl font-semibold sm:sticky sm:top-[calc(var(--header-h)+1rem)] sm:self-start">
 						{decade}s
 					</h2>
-					<ol className="m-0 ml-3.5 flex list-none flex-col gap-3 border-rule-strong border-l p-0 sm:ml-0">
+					<ol className="border-rule-strong m-0 ml-3.5 flex list-none flex-col gap-3 border-l p-0 sm:ml-0">
 						{shown
 							.filter(({ year }) => decadeOf(year) === decade)
 							.map((entry) => (
@@ -250,12 +250,12 @@ function Decades({
 							hash={`d${decade}`}
 							disabled={count === 0}
 							title={label}
-							className="group relative flex min-w-5 flex-1 flex-col gap-1 text-muted text-xs no-underline"
+							className="group text-muted relative flex min-w-5 flex-1 flex-col gap-1 text-xs no-underline"
 						>
 							<span className="sr-only">{label}</span>
 							<span
 								aria-hidden="true"
-								className="flex h-16 items-end rounded-sm group-hover:bg-wash"
+								className="group-hover:bg-wash flex h-16 items-end rounded-sm"
 							>
 								<span
 									className={cn(
@@ -308,21 +308,21 @@ function Entry({ entry, lines }: { entry: TimelineEntry; lines: LineId[] }) {
 		<>
 			<span
 				className={cn(
-					"absolute top-4 left-0 flex size-7 -translate-x-1/2 items-center justify-center rounded-full border border-rule-strong bg-surface",
+					"border-rule-strong bg-surface absolute top-4 left-0 flex size-7 -translate-x-1/2 items-center justify-center rounded-full border",
 					look.tone,
 				)}
 			>
 				<Icon aria-hidden="true" className="size-3.5" />
 			</span>
-			<article className="flex gap-4 rounded-xl border border-rule bg-surface p-4 shadow-raise">
+			<article className="border-rule bg-surface shadow-raise flex gap-4 rounded-xl border p-4">
 				<div className="flex min-w-0 flex-1 flex-col gap-1 text-sm [overflow-wrap:anywhere]">
-					<p className="m-0 flex flex-wrap gap-x-2 text-muted text-sm">
-						<span className="font-medium text-ink tabular-nums">
+					<p className="text-muted m-0 flex flex-wrap gap-x-2 text-sm">
+						<span className="text-ink font-medium tabular-nums">
 							{entry.date}
 						</span>
 						{entry.place ? <span>{entry.place}</span> : null}
 					</p>
-					<h3 className="m-0 font-display font-semibold text-lg leading-snug">
+					<h3 className="font-display m-0 text-lg leading-snug font-semibold">
 						{names.map((person, index) => (
 							<span key={person.key}>
 								{index === 0
@@ -338,7 +338,7 @@ function Entry({ entry, lines }: { entry: TimelineEntry; lines: LineId[] }) {
 									{person.name}
 								</Link>
 								{person.proof === "Possible" || person.proof === "Unproven" ? (
-									<span className="ml-1 font-normal text-muted text-xs">
+									<span className="text-muted ml-1 text-xs font-normal">
 										({person.proof.toLowerCase()} ancestor)
 									</span>
 								) : null}
@@ -349,11 +349,11 @@ function Entry({ entry, lines }: { entry: TimelineEntry; lines: LineId[] }) {
 						{entry.action}
 					</h3>
 					{texts.map((text) => (
-						<p key={text} className="m-0 text-muted">
+						<p key={text} className="text-muted m-0">
 							{text}
 						</p>
 					))}
-					<p className="m-0 text-muted text-xs">
+					<p className="text-muted m-0 text-xs">
 						{shownLines.map((line) => lineLabel(structure, line)).join(", ")}
 					</p>
 				</div>
@@ -361,14 +361,14 @@ function Entry({ entry, lines }: { entry: TimelineEntry; lines: LineId[] }) {
 					<Link
 						to="/documents/$objectId"
 						params={{ objectId: scan }}
-						className="flex w-20 shrink-0 flex-col gap-1 text-accent text-xs no-underline sm:w-28"
+						className="text-accent flex w-20 shrink-0 flex-col gap-1 text-xs no-underline sm:w-28"
 					>
 						<img
 							src={`/media/${scan}?thumb`}
 							alt="The record"
 							loading="lazy"
 							decoding="async"
-							className="aspect-[4/3] w-full rounded border border-rule object-cover object-top"
+							className="border-rule aspect-[4/3] w-full rounded border object-cover object-top"
 						/>
 						<span className="flex items-center gap-1">
 							<FileImage aria-hidden="true" className="size-3.5 shrink-0" />
@@ -389,7 +389,7 @@ function TimelineShell() {
 			role="status"
 			aria-busy="true"
 			aria-label="Loading the timeline"
-			className="flex flex-col gap-page"
+			className="gap-page flex flex-col"
 		>
 			<Card className="p-3">
 				<ShellBar className="h-[5.25rem] w-full" />

@@ -128,7 +128,7 @@ test("a proof links to the people it is about", async ({ page }) => {
 		.getByRole("link", { name: /John Ashgrove, the immigrant/ })
 		.click();
 	await expect(page).toHaveURL("/proofs/ashgrove-immigrant");
-	await page.getByRole("link", { name: "John Ashgrove" }).first().click();
+	await page.getByRole("link", { name: "John Ashgrove", exact: true }).click();
 	await expect(page).toHaveURL("/people/I0017");
 });
 

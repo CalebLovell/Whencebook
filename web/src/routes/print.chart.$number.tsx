@@ -88,11 +88,11 @@ function ChartSheet() {
 			<div className="sheet">
 				<header className="absolute top-[30px] right-[40px] left-[40px] flex items-end justify-between gap-6">
 					<h1
-						className="m-0 font-bold text-[26px] leading-tight"
+						className="m-0 text-[26px] leading-tight font-bold"
 						style={{ fontFamily: "Georgia, serif" }}
 					>
 						Chart {data.number}
-						<span className="font-normal text-[20px]">
+						<span className="text-[20px] font-normal">
 							{" "}
 							· {data.lineName} line
 						</span>
@@ -110,7 +110,7 @@ function ChartSheet() {
 						)}
 					</p>
 				</header>
-				<div className="absolute top-[94px] right-[40px] left-[40px] text-[11px] uppercase tracking-wide">
+				<div className="absolute top-[94px] right-[40px] left-[40px] text-[11px] tracking-wide uppercase">
 					{Array.from(
 						{ length: generations },
 						(_, depth) => data.firstGeneration + depth,
@@ -147,7 +147,7 @@ function ChartSheet() {
 					<Box key={box.slot} box={box} />
 				))}
 
-				<footer className="absolute right-[40px] bottom-[22px] left-[40px] flex items-end justify-between gap-6 border-black border-t pt-[6px]">
+				<footer className="absolute right-[40px] bottom-[22px] left-[40px] flex items-end justify-between gap-6 border-t border-black pt-[6px]">
 					<PrintKey>
 						<span>
 							<b>▸ 12</b>: their parents go on in chart 12
@@ -169,7 +169,7 @@ function Box({ box }: { box: ChartBox }) {
 	if (box.kind === "unknown") {
 		return (
 			<span
-				className="absolute -translate-y-1/2 text-[#666] text-[11px] italic"
+				className="absolute -translate-y-1/2 text-[11px] text-[#666] italic"
 				style={{ left: x + 4, top: y }}
 			>
 				not found yet
@@ -194,7 +194,7 @@ function Box({ box }: { box: ChartBox }) {
 			</div>
 			{box.continues ? (
 				<span
-					className="absolute -translate-y-1/2 font-bold text-[13px]"
+					className="absolute -translate-y-1/2 text-[13px] font-bold"
 					style={{ left: x + BOX + 5, top: y }}
 				>
 					▸ {box.continues}
@@ -221,8 +221,8 @@ function Details({
 			<span
 				className={
 					person.ancestorProof === "Unproven"
-						? "font-bold text-[13px] italic"
-						: "font-bold text-[13px]"
+						? "text-[13px] font-bold italic"
+						: "text-[13px] font-bold"
 				}
 				style={compact ? { fontSize: 12.5 } : undefined}
 			>

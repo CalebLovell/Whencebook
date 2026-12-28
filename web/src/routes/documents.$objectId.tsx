@@ -100,14 +100,14 @@ function DocumentPage() {
 	useViewerKeys(previous, next);
 	const missing = !valid || (query.isSuccess && !query.data);
 	return (
-		<div className="flex min-h-dvh flex-col bg-paper lg:h-dvh">
-			<header className="sticky top-0 z-10 flex min-h-12 items-center gap-2 border-rule border-b bg-surface px-2 py-1.5">
+		<div className="bg-paper flex min-h-dvh flex-col lg:h-dvh">
+			<header className="border-rule bg-surface sticky top-0 z-10 flex min-h-12 items-center gap-2 border-b px-2 py-1.5">
 				<CloseLink />
-				<h1 className="m-0 min-w-0 flex-1 truncate text-nowrap font-display font-semibold text-base">
+				<h1 className="font-display m-0 min-w-0 flex-1 truncate text-base font-semibold text-nowrap">
 					{query.data?.title ?? "Document"}
 				</h1>
 				{position ? (
-					<span className="hidden shrink-0 text-muted text-sm tabular-nums sm:inline">
+					<span className="text-muted hidden shrink-0 text-sm tabular-nums sm:inline">
 						{position}
 					</span>
 				) : null}
@@ -143,7 +143,7 @@ function DocumentPage() {
 					</div>
 					<aside
 						aria-label="About this document"
-						className="flex flex-col gap-5 border-rule border-t bg-surface p-page lg:overflow-y-auto lg:border-t-0 lg:border-l"
+						className="border-rule bg-surface p-page flex flex-col gap-5 border-t lg:overflow-y-auto lg:border-t-0 lg:border-l"
 					>
 						{query.isPending ? (
 							<DetailShell />
@@ -206,7 +206,7 @@ function Neighbour({
 function Block({ title, children }: { title: string; children: ReactNode }) {
 	return (
 		<section className="flex flex-col gap-2">
-			<h2 className="m-0 font-semibold text-muted text-sm">{title}</h2>
+			<h2 className="text-muted m-0 text-sm font-semibold">{title}</h2>
 			{children}
 		</section>
 	);
@@ -236,14 +236,14 @@ function Linked({ text }: { text: string }) {
 
 function Details({ document }: { document: DocumentDetail }) {
 	return (
-		<div className="flex animate-fade-in flex-col gap-6 text-sm">
+		<div className="animate-fade-in flex flex-col gap-6 text-sm">
 			<div className="flex flex-col gap-1">
-				<p className="m-0 text-muted">
+				<p className="text-muted m-0">
 					{[DOCUMENT_KIND_LABEL[document.kind], document.date]
 						.filter(Boolean)
 						.join(" · ")}
 				</p>
-				<p className="m-0 font-display font-semibold text-2xl leading-tight [overflow-wrap:anywhere]">
+				<p className="font-display m-0 text-2xl leading-tight font-semibold [overflow-wrap:anywhere]">
 					{document.title}
 				</p>
 			</div>
@@ -269,7 +269,7 @@ function Details({ document }: { document: DocumentDetail }) {
 								<Link
 									to="/people/$personKey"
 									params={{ personKey: person.key }}
-									className="font-medium text-accent"
+									className="text-accent font-medium"
 								>
 									{person.name}
 								</Link>{" "}
@@ -277,7 +277,7 @@ function Details({ document }: { document: DocumentDetail }) {
 									{person.lifespan}
 								</span>
 								{person.facts.length > 0 ? (
-									<span className="block text-muted">
+									<span className="text-muted block">
 										{person.facts.join(", ")}
 									</span>
 								) : null}
@@ -320,7 +320,7 @@ function Details({ document }: { document: DocumentDetail }) {
 										<Linked text={citation.page} />
 									</span>
 								) : null}
-								<span className="w-fit rounded-full border border-rule px-1.5 text-muted text-xs">
+								<span className="border-rule text-muted w-fit rounded-full border px-1.5 text-xs">
 									{confidenceLabel(citation.confidence)}
 								</span>
 							</li>
@@ -333,7 +333,7 @@ function Details({ document }: { document: DocumentDetail }) {
 					{document.notes.map((note) => (
 						<p
 							key={note}
-							className="m-0 whitespace-pre-line text-muted [overflow-wrap:anywhere]"
+							className="text-muted m-0 [overflow-wrap:anywhere] whitespace-pre-line"
 						>
 							<Linked text={note} />
 						</p>

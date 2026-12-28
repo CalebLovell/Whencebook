@@ -50,13 +50,13 @@ export function PictureGrid({
 					<PictureLink
 						picture={picture}
 						personKey={person.key}
-						className="flex flex-col gap-1 text-ink text-xs no-underline"
+						className="text-ink flex flex-col gap-1 text-xs no-underline"
 					>
 						<img
 							src={`/media/${picture.id}?thumb`}
 							alt={picture.description || `Picture of ${person.name}`}
 							loading="lazy"
-							className="aspect-square w-full rounded-md border border-rule object-cover object-top"
+							className="border-rule aspect-square w-full rounded-md border object-cover object-top"
 						/>
 						<span className="line-clamp-2 [overflow-wrap:anywhere]">
 							{picture.description || "Untitled"}

@@ -235,8 +235,8 @@ function FloatingCard({
 					}
 				: { "aria-hidden": true })}
 			className={cn(
-				"fixed z-50 flex flex-col overflow-hidden rounded-xl border bg-surface text-ink shadow-float",
-				pinned ? "border-rule-strong" : "pointer-events-none border-rule",
+				"bg-surface text-ink shadow-float fixed z-50 flex flex-col overflow-hidden rounded-xl border",
+				pinned ? "border-rule-strong" : "border-rule pointer-events-none",
 			)}
 			style={{
 				width: `min(${CARD_WIDTH}px, calc(100vw - ${MARGIN * 2}px))`,
@@ -247,7 +247,7 @@ function FloatingCard({
 		>
 			{pinned ? (
 				<div
-					className="flex h-8 shrink-0 cursor-grab touch-none select-none items-center justify-between border-rule border-b bg-wash pr-1 pl-2 text-muted active:cursor-grabbing"
+					className="border-rule bg-wash text-muted flex h-8 shrink-0 cursor-grab touch-none items-center justify-between border-b pr-1 pl-2 select-none active:cursor-grabbing"
 					onPointerDown={startDrag}
 					onPointerMove={moveDrag}
 					onPointerUp={endDrag}
@@ -259,7 +259,7 @@ function FloatingCard({
 						type="button"
 						onClick={onClose}
 						aria-label="Close"
-						className="flex size-6 cursor-pointer items-center justify-center rounded border-0 bg-transparent text-muted hover:bg-surface hover:text-ink"
+						className="text-muted hover:bg-surface hover:text-ink flex size-6 cursor-pointer items-center justify-center rounded border-0 bg-transparent"
 					>
 						<X aria-hidden="true" className="size-4" />
 					</button>
@@ -287,7 +287,7 @@ function FloatingCard({
 					</div>
 				) : null}
 				{!pinned ? (
-					<p className="m-0 text-muted text-xs">
+					<p className="text-muted m-0 text-xs">
 						Click to keep this card open.
 					</p>
 				) : null}
@@ -322,12 +322,12 @@ function LivingCardBody({
 	const structure = useStructure();
 	return (
 		<div className="flex flex-col gap-1">
-			<p className="m-0 flex items-center gap-1.5 text-muted text-xs">
+			<p className="text-muted m-0 flex items-center gap-1.5 text-xs">
 				{person.living ? (
 					<>
 						<span
 							aria-hidden="true"
-							className="inline-block size-2 rounded-full bg-immigrant"
+							className="bg-immigrant inline-block size-2 rounded-full"
 						/>
 						Living
 					</>
@@ -336,11 +336,11 @@ function LivingCardBody({
 				)}
 				{adopted ? " · adopted" : ""}
 			</p>
-			<p className="m-0 font-display font-semibold leading-snug [overflow-wrap:anywhere]">
+			<p className="font-display m-0 leading-snug font-semibold [overflow-wrap:anywhere]">
 				{person.name}
 			</p>
 			{person.years ? (
-				<p className="m-0 text-muted text-sm tabular-nums">{person.years}</p>
+				<p className="text-muted m-0 text-sm tabular-nums">{person.years}</p>
 			) : null}
 			{person.born ? (
 				<p className="m-0 text-sm [overflow-wrap:anywhere]">
@@ -348,13 +348,13 @@ function LivingCardBody({
 				</p>
 			) : null}
 			{person.died ? (
-				<p className="m-0 text-muted text-sm [overflow-wrap:anywhere]">
+				<p className="text-muted m-0 text-sm [overflow-wrap:anywhere]">
 					{person.died.startsWith("Buried") ? "" : "Died "}
 					{person.died}
 				</p>
 			) : null}
 			{line ? (
-				<p className="m-0 mt-1 text-muted text-xs">
+				<p className="text-muted m-0 mt-1 text-xs">
 					{lineLabel(structure, line)}
 				</p>
 			) : null}
@@ -367,10 +367,10 @@ function CardBody({ slot, line }: { slot: ChartSlot; line: LineId | null }) {
 	if (slot.kind === "unknown") {
 		return (
 			<div className="flex items-start gap-2">
-				<CircleHelp aria-hidden="true" className="mt-0.5 size-5 text-muted" />
+				<CircleHelp aria-hidden="true" className="text-muted mt-0.5 size-5" />
 				<div>
-					<p className="m-0 font-display font-semibold">Unknown {slot.role}</p>
-					<p className="m-0 text-muted text-sm">
+					<p className="font-display m-0 font-semibold">Unknown {slot.role}</p>
+					<p className="text-muted m-0 text-sm">
 						The {slot.role} of {slot.childName} isn't in the tree yet.
 					</p>
 				</div>
@@ -383,10 +383,10 @@ function CardBody({ slot, line }: { slot: ChartSlot; line: LineId | null }) {
 			<div className="flex items-center gap-3">
 				<Portrait person={person} className="size-12" />
 				<div className="min-w-0">
-					<p className="m-0 text-muted text-xs">
+					<p className="text-muted m-0 text-xs">
 						{lineLabel(structure, person.line ?? line)}
 					</p>
-					<p className="m-0 font-display font-semibold leading-snug [overflow-wrap:anywhere]">
+					<p className="font-display m-0 leading-snug font-semibold [overflow-wrap:anywhere]">
 						{person.name}
 					</p>
 				</div>
@@ -398,7 +398,7 @@ function CardBody({ slot, line }: { slot: ChartSlot; line: LineId | null }) {
 				</p>
 			) : null}
 			{person.deathPlace ? (
-				<p className="m-0 -mt-2 text-muted text-sm [overflow-wrap:anywhere]">
+				<p className="text-muted m-0 -mt-2 text-sm [overflow-wrap:anywhere]">
 					Died in {person.deathPlace}
 				</p>
 			) : null}

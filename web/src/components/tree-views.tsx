@@ -462,7 +462,7 @@ function CountryKey({ colored }: { colored: string[] }) {
 				<li key={label} className="flex items-center gap-1.5">
 					<span
 						aria-hidden="true"
-						className="size-3.5 rounded border border-rule"
+						className="border-rule size-3.5 rounded border"
 						style={{ background: fill }}
 					/>
 					{label}
@@ -479,7 +479,7 @@ function RootChip({ root, view }: { root: string; view: View }) {
 	const name =
 		index.data?.find((entry) => entry.key === root)?.name ?? "One person";
 	return (
-		<span className="inline-flex h-8 max-w-80 shrink-0 items-center gap-1.5 rounded-full bg-accent-soft pl-3 text-accent text-sm">
+		<span className="bg-accent-soft text-accent inline-flex h-8 max-w-80 shrink-0 items-center gap-1.5 rounded-full pl-3 text-sm">
 			<UserRound aria-hidden="true" className="size-4 shrink-0" />
 			<span className="truncate font-medium">From {name}</span>
 			<Link
@@ -487,7 +487,7 @@ function RootChip({ root, view }: { root: string; view: View }) {
 				search={{ ...search, root: undefined }}
 				aria-label="Show the lines again"
 				title="Show the lines again"
-				className="flex size-8 shrink-0 items-center justify-center rounded-full hover:bg-surface"
+				className="hover:bg-surface flex size-8 shrink-0 items-center justify-center rounded-full"
 			>
 				<X aria-hidden="true" className="size-4" />
 			</Link>
@@ -586,7 +586,7 @@ function ChartHeading({
 	return (
 		<div className="flex min-h-8 flex-wrap items-center gap-x-6 gap-y-2">
 			<p className="m-0 flex flex-wrap items-baseline gap-x-3">
-				<span className="font-display font-semibold text-xl">{title}</span>
+				<span className="font-display text-xl font-semibold">{title}</span>
 				<span className="text-muted" aria-live="polite">
 					{picked === null
 						? `${number(people.length)} people, ${number(immigrants)} of them immigrants`
@@ -610,7 +610,7 @@ function ZoomControl({
 }) {
 	return (
 		<div className="pointer-events-none sticky bottom-4 z-10 -mt-14 flex justify-end max-lg:bottom-20">
-			<div className="pointer-events-auto flex items-center rounded-full border border-rule bg-surface p-1 shadow-float">
+			<div className="border-rule bg-surface shadow-float pointer-events-auto flex items-center rounded-full border p-1">
 				<IconButton
 					label="Zoom out"
 					icon={ZoomOut}
@@ -622,7 +622,7 @@ function ZoomControl({
 					title="Fit the whole fan"
 					onClick={() => onZoom(1)}
 					disabled={zoom === 1}
-					className="h-9 w-14 cursor-pointer rounded-full text-center text-sm tabular-nums hover:bg-wash disabled:cursor-default disabled:text-muted disabled:hover:bg-transparent"
+					className="hover:bg-wash disabled:text-muted h-9 w-14 cursor-pointer rounded-full text-center text-sm tabular-nums disabled:cursor-default disabled:hover:bg-transparent"
 				>
 					{Math.round(zoom * 100)}%
 				</button>
@@ -735,7 +735,7 @@ function FanView({
 			<div
 				ref={frame}
 				className={cn(
-					"-mx-page overflow-x-auto px-page [scrollbar-width:thin]",
+					"-mx-page px-page [scrollbar-width:thin] overflow-x-auto",
 					zoom > 1 && "cursor-grab",
 				)}
 			>
@@ -751,7 +751,7 @@ function FanView({
 					) : query.data.branches.every((b) => b.slots.length === 0) ? (
 						<NotFound />
 					) : (
-						<div className="size-full animate-fade-in">
+						<div className="animate-fade-in size-full">
 							<FanChart
 								tree={query.data}
 								hubLabel={`${lines.length} lines`}
@@ -805,12 +805,12 @@ function PedigreeView({
 					aria-label="Go to a line"
 					className="-mt-2 flex flex-wrap items-center gap-x-1 text-sm"
 				>
-					<span className="mr-1 text-muted">Go to</span>
+					<span className="text-muted mr-1">Go to</span>
 					{branches.map(({ line }) => (
 						<a
 							key={line}
 							href={`#line-${line}`}
-							className="rounded-full px-2 py-0.5 text-accent no-underline hover:bg-accent-soft"
+							className="text-accent hover:bg-accent-soft rounded-full px-2 py-0.5 no-underline"
 						>
 							{lineName(structure, line)}
 						</a>
@@ -819,7 +819,7 @@ function PedigreeView({
 			) : null}
 			<div
 				ref={frame}
-				className="-mx-page cursor-grab overflow-x-auto px-page pb-2 [scrollbar-width:thin]"
+				className="-mx-page px-page cursor-grab [scrollbar-width:thin] overflow-x-auto pb-2"
 			>
 				{query.isPending ? (
 					<PedigreeShell />
@@ -828,7 +828,7 @@ function PedigreeView({
 				) : branches.length === 0 ? (
 					<NotFound />
 				) : (
-					<div className="flex w-max animate-fade-in flex-col gap-10">
+					<div className="animate-fade-in flex w-max flex-col gap-10">
 						{branches.map((branch, index) => (
 							<PedigreeBranch
 								key={branch.line ?? "root"}
@@ -892,7 +892,7 @@ function PedigreeBranch({
 	return (
 		<section className="flex flex-col gap-1">
 			{titled ? (
-				<h2 className="sticky left-0 m-0 w-fit font-display font-semibold text-lg">
+				<h2 className="font-display sticky left-0 m-0 w-fit text-lg font-semibold">
 					{lineLabel(structure, branch.line)}
 				</h2>
 			) : null}
@@ -929,7 +929,7 @@ function prefixPointer(
 function DescendantsSummary({ data }: { data: DescendantsData }) {
 	if (!data.available) return null;
 	return (
-		<p className="m-0 text-muted text-sm">
+		<p className="text-muted m-0 text-sm">
 			{data.people.toLocaleString("en-US")} people, {data.living} of them living
 		</p>
 	);
@@ -970,7 +970,7 @@ function Descendants({
 				role="status"
 				aria-busy="true"
 				aria-label="Loading descendants"
-				className="flex flex-col gap-page"
+				className="gap-page flex flex-col"
 			>
 				<Card className="flex flex-col gap-3">
 					<ShellBar className="h-6 w-48" />
@@ -1007,7 +1007,7 @@ function Descendants({
 		);
 	}
 	return (
-		<div className="flex animate-fade-in flex-col gap-page">
+		<div className="animate-fade-in gap-page flex flex-col">
 			<DescendantsSummary data={data} />
 			{children(groups)}
 		</div>
@@ -1042,7 +1042,7 @@ function ListView({
 							<div>
 								<CardTitle className="text-xl">{group.name}</CardTitle>
 								{group.note ? (
-									<p className="m-0 mt-1 text-muted text-sm italic">
+									<p className="text-muted m-0 mt-1 text-sm italic">
 										{group.note}
 									</p>
 								) : null}
@@ -1109,14 +1109,14 @@ function AncestorListView({
 					<NotFound />
 				</Card>
 			) : (
-				<div className="flex animate-fade-in flex-col gap-page">
+				<div className="animate-fade-in gap-page flex flex-col">
 					{groups.map((group) => (
 						<Card key={group.id} className="flex flex-col gap-4">
 							{group.name ? (
 								<div>
 									<CardTitle className="text-xl">{group.name}</CardTitle>
 									{group.note ? (
-										<p className="m-0 mt-1 text-muted text-sm italic">
+										<p className="text-muted m-0 mt-1 text-sm italic">
 											{group.note}
 										</p>
 									) : null}
@@ -1126,10 +1126,10 @@ function AncestorListView({
 								<section
 									// biome-ignore lint/suspicious/noArrayIndexKey: branches keep their order
 									key={index}
-									className="overflow-x-auto border-rule border-t pt-3 first:border-t-0 first:pt-0"
+									className="border-rule overflow-x-auto border-t pt-3 first:border-t-0 first:pt-0"
 								>
 									{root ? null : (
-										<h3 className="m-0 mb-1 font-display font-semibold text-base">
+										<h3 className="font-display m-0 mb-1 text-base font-semibold">
 											{lineLabel(structure, branch.line)}
 										</h3>
 									)}

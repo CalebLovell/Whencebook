@@ -235,8 +235,8 @@ function People({
 	}
 	const groups = grouped(people, lines, sort, structure);
 	return (
-		<div className="flex animate-fade-in flex-col gap-10">
-			<p className="m-0 -mb-6 text-muted" aria-live="polite">
+		<div className="animate-fade-in flex flex-col gap-10">
+			<p className="text-muted m-0 -mb-6" aria-live="polite">
 				{people.length.toLocaleString("en-US")}{" "}
 				{people.length === 1 ? "ancestor" : "ancestors"}
 			</p>
@@ -269,9 +269,9 @@ function PeopleGroup({
 	return (
 		<section className="flex flex-col gap-4">
 			{group.label ? (
-				<h2 className="m-0 flex items-baseline gap-2.5 font-display font-semibold text-2xl">
+				<h2 className="font-display m-0 flex items-baseline gap-2.5 text-2xl font-semibold">
 					{group.label}
-					<span className="font-normal font-sans text-base text-muted tabular-nums">
+					<span className="text-muted font-sans text-base font-normal tabular-nums">
 						{group.people.length}
 					</span>
 				</h2>

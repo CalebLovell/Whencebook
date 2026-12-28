@@ -39,7 +39,7 @@ export function ProofTag({
 			/>
 			{level}
 			{person.lifeStory ? (
-				<LifeStoryMark className="ml-auto text-muted" />
+				<LifeStoryMark className="text-muted ml-auto" />
 			) : null}
 		</p>
 	);
