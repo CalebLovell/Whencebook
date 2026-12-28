@@ -1,0 +1,28 @@
+name: Something isn't working
+description: A problem with the website, the checks or the format.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public, so please leave out real people's names, dates and records.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: sample
+    attributes:
+      label: Does it also happen with the made-up family?
+      description: Run `npm start` with no folder to see it.
+      options:
+        - "Yes"
+        - "No, only with my own tree"
+        - I haven't tried
+  - type: input
+    id: setup
+    attributes:
+      label: Computer and browser
+      placeholder: Windows 11, Firefox
